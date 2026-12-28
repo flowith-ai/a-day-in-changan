@@ -4,7 +4,7 @@
 
 ![The whole of Chang'an at dawn, seen from the northwest](docs/dawn.jpg)
 
-**One shot · 84 square kilometres · 238,786 buildings · 4,023 people and animals · built in code, rendered in Blender on one laptop**
+**One shot · 84 square kilometres · 238,786 buildings · 4,023 people and animals · built in code, rendered in Blender on one computer**
 
 Around the year 750, Chang'an was very likely the largest city in the world. Its wooden houses are gone. What remains is a street plan in the ground, measured by archaeologists in the 1950s and 60s, and what the people who lived there wrote down.
 
