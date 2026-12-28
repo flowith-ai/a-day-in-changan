@@ -214,7 +214,8 @@ def FULL(
 def main():
     G = {}
     done = lambda i: os.path.exists(f'{OUT}/{i}.npz')
-    pri = {k: n for n, k in enumerate(K.get('first', '').split(','))}
+    pri = {k: n for n, k in enumerate(('s00,y1,y2,y3,' + K.get('first', '')).split(','))}
+    pri.update(s00=0, y3=0.5)
     for q in (J['areas'] if Q == ['all'] else Q):
         r = J['areas'][q]
         for i, p in r['points'].items():

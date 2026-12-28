@@ -58,7 +58,8 @@ button:hover {
 }
 #v,
 #c,
-#shade {
+#shade,
+.was {
   position: fixed;
   inset: 0;
   width: 100%;
@@ -73,6 +74,13 @@ button:hover {
   transition: opacity 0.55s linear;
   pointer-events: none;
   touch-action: none;
+}
+.was {
+  pointer-events: none;
+  transition: opacity 0.8s ease-in-out;
+}
+.was.off {
+  opacity: 0;
 }
 .walk #c {
   opacity: 1;

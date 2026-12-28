@@ -47,7 +47,35 @@ def heal():
                 d > 1 and out.add(tuple(sorted((i, j))))
                 continue
             Q += [(k, d + 1) for k in A.get(j, ())]
-    return sorted(out)
+    # skip a direct link when a route already exists and is less than 30% longer: long strides cut through people
+    import heapq
+
+    P = lambda i: np.array(N[i]['p'])
+    G = {i: {} for i in N}
+
+    def put(a, b):
+        G[a][b] = G[b][a] = float(np.linalg.norm(P(a) - P(b)))
+
+    def far(a, b, lim):
+        D = {a: 0.0}
+        Q = [(0.0, a)]
+        while Q:
+            d, i = heapq.heappop(Q)
+            if i == b:
+                return d
+            for j, w in G[i].items():
+                if d + w < min(lim, D.get(j, 1e18)):
+                    D[j] = d + w
+                    heapq.heappush(Q, (d + w, j))
+        return 1e18
+
+    keep = {tuple(sorted(e)) for e in E}
+    [put(*e) for e in keep]
+    for l, a, b in sorted((float(np.linalg.norm(P(a) - P(b))), a, b) for a, b in out - keep):
+        if far(a, b, l * 1.3 + 1e-6) > l * 1.3:
+            put(a, b)
+            keep.add((a, b))
+    return sorted(keep)
 
 
 E = heal()
@@ -238,7 +266,7 @@ D = dict(
     links=L,
     f0=135,
     last=4158,
-    dur=228.5,
+    dur=254.933,
     into=into,
     **({'film': os.environ['FILM']} if 'FILM' in os.environ else {}),
 )

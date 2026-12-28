@@ -5,7 +5,7 @@ Each viewpoint is a panorama with depth, rendered with the light the film has at
 ```sh
 python3 fetch.py city
 .venv/bin/python walk/points.py                                          # where the viewpoints are
-tools/bl.sh scene/panorama.py walk/points.json x 8192 24                 # x is the crossroads; "all" renders all 228
+tools/bl.sh scene/panorama.py walk/points.json x 8192 24                 # x is the crossroads; "all" renders all 231
 .venv/bin/python walk/develop.py out/walk out/faces                      # the grade of the film, six cube faces
 .venv/bin/python walk/encode.py out/faces walk/page/n                    # images for the web
 .venv/bin/python walk/pack.py                                            # graph, stops and map in data.json
@@ -27,4 +27,5 @@ ffmpeg -i film.mp4 -c:v libx264 -crf 21 -g 120 -keyint_min 120 -sc_threshold 0 -
 | `page/main.js` | Film, stops, input, map, sound |
 | `page/walk.js` | Drawing: panoramas at rest, depth meshes in motion |
 | `page/sign.js` | The visitor's text on the banner, following its folds |
+| `leaves.py` | Gives each clump of leaves one smooth depth, so tree crowns move as a whole (used by `encode.py`) |
 | `points.py` | Places the viewpoints and keeps them clear of people |

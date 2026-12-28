@@ -12,8 +12,7 @@ const $ = (s) => document.querySelector(s),
   mix = (a, b, k) => a + (b - a) * k,
   sm = (x) => ((x = cl(x)), x * x * (3 - 2 * x)),
   wrap = (a) => a - 2 * PI * Math.round(a / 2 / PI);
-const far = /\.agentspace\.page$/.test(location.hostname) ? window.FAR || '' : '',
-  again = async (u, k = 0) => {
+const again = async (u, k = 0) => {
     try {
       const r = await fetch(u);
       if (!r.ok) throw Error(u + ' ' + r.status);
@@ -344,6 +343,12 @@ const back = () => {
 };
 async function jump(i) {
   if (mode === 'leaving' || mode === 'stopping') return;
+  const off = () => {
+    if (hang && i !== D.sign.i) {
+      hang = false;
+      signUI();
+    }
+  };
   if (mode !== 'walk') {
     if (mode === 'film') V.pause();
     mode = 'intro';
@@ -351,21 +356,39 @@ async function jump(i) {
   }
   if (i === at) return;
   const p = path(at, i);
-  if (p && p.length <= 9) return go(p);
+  if (p && p.length <= 9) {
+    off();
+    return go(p);
+  }
   mode = 'stopping';
-  C.style.opacity = 0;
-  const g = W.load(i);
-  await Promise.all([g.catch(() => 0), new Promise((r) => setTimeout(r, 520))]);
-  C.style.opacity = '';
+  const t = setTimeout(() => hint(L('正在过去', 'On the way'), 9e3), 700);
+  await W.load(i).catch(() => 0);
+  clearTimeout(t);
+  hint('');
   if (!W.ok(i)) {
     mode = 'walk';
+    loop();
     return;
   }
+  ghost();
+  off();
   eye = N[i].p.slice();
   yaw = N[i].y ?? pose(N[i].t).yaw;
   pit = 0;
   frame0 = N[i].t;
   enter(i);
+}
+// Between two distant viewpoints: keep the current view as a still and dissolve straight into the next one, without the film showing through
+function ghost() {
+  W.draw({ eye, yaw, pit, fov, a: at, m: 0, near: clip() });
+  const h = document.createElement('canvas');
+  h.className = 'was';
+  h.width = C.width;
+  h.height = C.height;
+  h.getContext('2d').drawImage(C, 0, 0);
+  C.after(h);
+  requestAnimationFrame(() => requestAnimationFrame(() => h.classList.add('off')));
+  setTimeout(() => h.remove(), 1100);
 }
 const go = (p) => {
   queue = p.slice();
@@ -656,7 +679,7 @@ function tick() {
   }
   if (edge) {
     const S = street(at) && street(edge),
-      top = S ? 3.3 / dist3(N[at].p, N[edge].p) : 0.85,
+      top = S ? 2.8 / dist3(N[at].p, N[edge].p) : 0.85,
       vm = cl(top, 0.5, 2.2) * (queue.length > 3 ? 1.7 : 1),
       nx = queue[0],
       rem = 1 - k + (nx && W.ok(nx) ? queue.length : 0),

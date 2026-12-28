@@ -185,9 +185,17 @@ yy[int(np.argmin(abs(np.array(yy) - p[2860, 1])))] = p[2860, 1]
 end = arm('s', 2860, [(np.interp(-y, -p[2650:3075, 1], p[2650:3075, 0]), y) for y in yy], (1, 0))
 link(end, B[0])
 for i, q in dict(a10=(1.15, 1.05), s01=(-1.0, 0.9), x03=(0, 0.6), x21=(0.4, 0.4), x11=(-0.5, 0)).items():
-    N[i]['p'] = (np.asarray(N[i]['p'], float) + [*q, 0]).tolist()  # these sat against a load, a tree trunk or a person; moved a step or two away
-add('k0', (-3031.2, 4784.6), 2860, 's')
-[link('k0', i) for i in ('s00', 'x63')]  # facing the blank banner, with nobody in the way
+    N[i]['p'] = (
+        np.asarray(N[i]['p'], float) + [*q, 0]
+    ).tolist()  # these sat against a load, a tree trunk or a person; moved a step or two away
+add('k0', (-3031.2, 4784.6), 2640, 's')
+link('k0', 'x63')  # facing the blank banner, with nobody in the way
+# the film passes exactly here at frame 2640: same place, same moment, so stopping there shows that very picture; four steps then lead around the people to the banner
+N['s00'].update(p=[*map(float, p[2640])], T=2640)
+[add(i, q, 2640, 's') for i, q in dict(y1=(-3026.4, 4786.8), y2=(-3028.2, 4787.0), y3=(-3029.9, 4786.6)).items()]
+W_ = ['s00', 'y1', 'y2', 'y3', 'k0']
+[link(x, y) for x, y in zip(W_[:-1], W_[1:])]
+[link(x, y) for x, y in (('y2', 'x53'), ('y3', 'x63'), ('y1', 'x43'))]
 print('aerial', len(A) + len(B) + 20, 'street', len(low), 'tightest', sorted((round(d, 2), i) for i, d in low)[:8])
 Q = {}
 for i, n in N.items():

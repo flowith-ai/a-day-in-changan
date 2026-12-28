@@ -8,6 +8,9 @@ import numpy as np
 from PIL import Image
 from multiprocessing import Pool
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from leaves import soft
+
 Image.MAX_IMAGE_PIXELS = None
 
 
@@ -34,15 +37,23 @@ def one(a):
     k = float(np.percentile(z, 0.02))
     v = np.clip(np.round(8191 * k / np.maximum(z, k)), 0, 8191).astype('u2')
     v[z >= 5.9e4] = 0
+    p = m['p']
+    leaf = float(p[2]) < 14
+    if leaf:
+        v = soft(v)[0]  # leaves in the street move as one clump, see leaves.py
     # distant parallax is invisible even after a step: drop the useless low bits to shrink the image
     o = np.zeros((6 * 512, 512, 3), 'u1')
     q = v.reshape(-1, 512)
     o[..., 0] = q >> 8
     o[..., 1] = q & 255
     Image.fromarray(o).save(f'{d}/z.webp', lossless=True, quality=80, method=5, exact=True)
-    p = m['p']
     json.dump(
-        dict(p=[round(float(p[0]), 3), round(float(p[2]), 3), round(-float(p[1]), 3)], T=int(m['T']), k=round(k, 4)),
+        dict(
+            **({'leaf': 1} if leaf else {}),
+            p=[round(float(p[0]), 3), round(float(p[2]), 3), round(-float(p[1]), 3)],
+            T=int(m['T']),
+            k=round(k, 4),
+        ),
         open(f'{d}/_.json', 'w'),
     )
     return (
