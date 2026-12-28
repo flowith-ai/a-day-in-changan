@@ -86,6 +86,6 @@ A stone bridge was excavated at the crossroads and is on display in the Tang Wes
 | 238,786 buildings, 717,650 wall segments, 155,065 trees | Counted in the scene file. Buildings are laid out to fill each ward and are not archaeological counts. |
 | 4,023 people and animals | Rows in the crowd schedule |
 | 44.3 billion triangles | With every instance expanded. About 71.6 million are unique. |
-| The path of the sun | Latitude 34.27° N, mid-September |
+| The path of the sun | Latitude 34.27° N, mid-September, at dawn, in the market streets and at dusk. During the half-minute flight from Chengtian Gate to the West Market the sun sits 2 to 11° lower than it really would, so the light turns smoothly |
 
 If you know a source that contradicts any of this, please open an issue.
