@@ -325,6 +325,8 @@ async function resume(f) {
   place = null;
   hang = false;
   signUI();
+  $('#ring').classList.remove('on');
+  if (edge && k > 0.5 && W.ok(edge)) at = edge;
   f = f ?? back();
   V.currentTime = tm(f);
   await new Promise((r) => {
@@ -354,7 +356,7 @@ async function resume(f) {
       yaw = mix(a.yaw, yw, x);
       pit = mix(a.pit, q.pit, x);
       fov = mix(a.fov, wide(q.fov), x);
-      W.draw({ eye, yaw, pit, fov, a: at, m: 0, near: clip() });
+      W.draw({ eye, yaw, pit, fov, a: at, m: 0, near: clip(), sign: signOn });
       x < 1 ? requestAnimationFrame(go) : r();
     };
     go();
@@ -420,7 +422,7 @@ async function jump(i) {
 }
 // Between two distant viewpoints: keep the current view as a still and dissolve straight into the next one, without the film showing through
 function ghost() {
-  W.draw({ eye, yaw, pit, fov, a: at, m: 0, near: clip() });
+  W.draw({ eye, yaw, pit, fov, a: at, m: 0, near: clip(), sign: signOn });
   const h = document.createElement('canvas');
   h.className = 'was';
   h.width = C.width;
@@ -860,7 +862,10 @@ D.stops.forEach((s, j) => {
       mode === 'film' && V.play().catch(() => 0);
     }
   };
-  e.onpointerdown = (v) => v.stopPropagation();
+  e.onpointerdown = (v) => {
+    if (mode === 'film') hit = s;
+    else v.stopPropagation();
+  };
   s.el = e;
   tl.append(e);
 });
@@ -870,7 +875,9 @@ const tip = (s, e) => {
   t.style.left = e.style.left;
   t.classList.add('on');
 };
-let scrub = false;
+let scrub = false,
+  hit = null,
+  sx = 0;
 const seek = (e) => {
   const r = tl.getBoundingClientRect(),
     x = cl((e.clientX - r.left) / r.width);
@@ -885,14 +892,19 @@ tl.addEventListener('pointerdown', (e) => {
   }
   if (mode !== 'film') return;
   scrub = true;
+  sx = e.clientX;
   B.remove('end');
   tl.setPointerCapture(e.pointerId);
   seek(e);
 });
 tl.addEventListener('pointermove', (e) => scrub && seek(e));
-tl.addEventListener('pointerup', () => {
-  scrub && V.play().catch(() => 0);
+tl.addEventListener('pointerup', (e) => {
+  if (scrub) {
+    if (hit && abs(e.clientX - sx) < 5) V.currentTime = tm(hit.f);
+    V.play().catch(() => 0);
+  }
   scrub = false;
+  hit = null;
 });
 V.addEventListener('timeupdate', () => {
   if (!scrub) $('#pos').style.width = (V.currentTime / dur()) * 100 + '%';
@@ -1096,6 +1108,7 @@ function map() {
     M.setAttribute('viewBox', box.map((v) => v.toFixed(1)).join(' '));
     dots.forEach((e) => e.setAttribute('r', ((105 * w) / a[2]).toFixed(2)));
     M.classList.toggle('in', mz > 0.5);
+    M.style.overflow = mz > 0.02 ? 'hidden' : '';
   }
   const s = `translate(${eye[0].toFixed(1)} ${eye[2].toFixed(1)}) rotate(${((yaw * 180) / PI).toFixed(1)}) scale(${(box[2] / MB.box[2]).toFixed(4)})`;
   if (s !== mk) me.setAttribute('transform', (mk = s));
@@ -1142,7 +1155,7 @@ async function hangUp() {
     await jump(D.sign.i);
   }
   const y0 = yaw,
-    y1 = yaw + wrap(D.sign.y - yaw),
+    y1 = yaw + wrap(D.sign.y - (innerWidth < innerHeight ? 0.135 : 0) - yaw),
     p0 = pit,
     t0 = now();
   const turn = () => {
