@@ -1,10 +1,20 @@
 // A Day in Chang’an. Stop the film anywhere and walk in from that exact camera position; go back to the film from the nearest frame.
 import { walker } from './walk.js';
 import { SIGN } from './sign.js';
+// Chinese by default; English with ?lang=en, or when it was the last choice
+let EN =
+  (
+    new URLSearchParams(location.search).get('lang') ||
+    (() => {
+      try {
+        return localStorage.lang;
+      } catch (e) {}
+    })() ||
+    'zh'
+  ).slice(0, 2) === 'en';
 const $ = (s) => document.querySelector(s),
   B = document.body.classList,
   Q = new URLSearchParams(location.search),
-  EN = (Q.get('lang') || navigator.language || 'zh').slice(0, 2) !== 'zh',
   L = (z, e) => (EN ? e : z),
   now = () => performance.now(),
   { PI, sin, cos, tan, atan, atan2, asin, abs, min, max, hypot, sqrt, exp } = Math,
@@ -40,19 +50,49 @@ const T = {
   lnk: ['复制链接', 'Copy link'],
   line: ['造出你的宇宙，在画布中流动', 'Make your universe. Let it flow on a canvas.'],
   again: ['从头再看', 'Watch again'],
+  make: ['做同款', 'Make yours'],
+  repo: ['开源', 'Source'],
+  hang: ['挂招牌', 'Hang a sign'],
+  tongue: ['English', '中文'],
+  gift: ['免费领 Claude Code', 'Free Claude Code'],
+  giftL: ['免费领 Claude Code，造你自己的城', 'Free Claude Code. Build your own city.'],
 };
-document.documentElement.lang = EN ? 'en' : 'zh-CN';
-document.title = L('长安的一天', 'A Day in Tang Chang’an');
-document.querySelectorAll('[data-t]').forEach((e) => (e.textContent = L(...T[e.dataset.t])));
 $('#ttl').innerHTML = await again('title.svg').then((r) => r.text());
-$('#nm').placeholder = L('写上你的店名', 'Name your shop');
-const LK = [
-    ...(D.links.make ? [[D.links.make, L('做同款', 'Make yours')]] : []),
-    ...(D.links.repo ? [[D.links.repo, L('开源', 'Source')]] : []),
-  ],
-  links = LK.map(([u, t]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join('');
-$('#links').innerHTML = links + `<a href="#" id="hang">${L('挂招牌', 'Hang a sign')}</a>`;
+const links = ['make', 'repo']
+  .filter((k) => D.links[k])
+  .map((k) => `<a href="${D.links[k]}" target="_blank" rel="noopener" data-t="${k}"></a>`)
+  .join('');
+$('#links').innerHTML = links + '<a href="#" id="hang" data-t="hang"></a><a href="#" id="tongue" data-t="tongue"></a>';
 $('#links2').innerHTML = `<a href="https://flowith.io" target="_blank" rel="noopener">flowith.io</a>` + links;
+// optional giveaway link (links.gift in data.json): large on the opening and closing screens, always at the top right while walking
+if (D.links.gift) {
+  document.querySelectorAll('.gift').forEach((e) => (e.href = D.links.gift));
+  B.add('gifts');
+}
+const say = () => {
+  document.documentElement.lang = EN ? 'en' : 'zh-CN';
+  document.title = L('长安的一天', 'A Day in Tang Chang’an');
+  document.querySelectorAll('[data-t]').forEach((e) => (e.textContent = L(...T[e.dataset.t])));
+  $('#nm').placeholder = L('写上你的店名', 'Name your shop');
+};
+say();
+$('#tongue').onclick = (e) => {
+  e.preventDefault();
+  poke();
+  EN = !EN;
+  try {
+    localStorage.lang = EN ? 'en' : 'zh';
+  } catch (_) {}
+  const u = new URL(location.href);
+  EN ? u.searchParams.set('lang', 'en') : u.searchParams.delete('lang');
+  history.replaceState(null, '', u);
+  say();
+  hint('');
+  ui();
+  place = null;
+  $('#cap').classList.remove('on');
+  caption();
+};
 const I = {
   play: '<svg viewBox="0 0 18 18"><path d="M4 2l12 7-12 7z"/></svg>',
   pause: '<svg viewBox="0 0 18 18"><path d="M4 2h3.4v14H4zM10.6 2H14v14h-3.4z"/></svg>',
@@ -578,6 +618,7 @@ V.addEventListener('click', () => {
   }
 });
 addEventListener('pointerdown', poke);
+addEventListener('pointermove', poke, { passive: true });
 addEventListener('keydown', (e) => {
   if (e.target.tagName === 'INPUT') {
     if (e.key === 'Enter') e.target.blur();

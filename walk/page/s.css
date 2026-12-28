@@ -190,6 +190,7 @@ button:hover {
   border-color: var(--gold);
 }
 #intro small {
+  display: block;
   font-size: 12.5px;
   opacity: 0.72;
 }
@@ -547,6 +548,88 @@ button:hover {
   margin-right: 0.5em;
   opacity: 0.6;
 }
+/* giveaway link: a gilded plaque with light sweeping across it */
+.gift {
+  display: none;
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: #1d1204;
+  text-shadow: none;
+  background: linear-gradient(100deg, #d99a4a, #ffdf9e 38%, #f3bd6c 62%, #d99a4a);
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px #fff0cc99 inset,
+    0 0 18px #f0bd7799,
+    0 0 60px #e0a45866;
+  animation: glow 2.8s ease-in-out infinite alternate;
+}
+.gifts .gift {
+  display: inline-block;
+}
+.gift:hover {
+  color: #000;
+  filter: brightness(1.1);
+}
+.gift:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+.gift:after {
+  content: '';
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 42%;
+  background: linear-gradient(90deg, #fff0, #ffffffd9, #fff0);
+  transform: translateX(-160%) skewX(-20deg);
+  animation: sweep 3.4s cubic-bezier(0.4, 0, 0.3, 1) infinite;
+}
+@keyframes sweep {
+  45%,
+  to {
+    transform: translateX(360%) skewX(-20deg);
+  }
+}
+@keyframes glow {
+  to {
+    box-shadow:
+      0 0 0 1px #fff0cc inset,
+      0 0 30px #ffd58fcc,
+      0 0 100px #f0bd7788;
+  }
+}
+.gift.big {
+  font-size: clamp(16px, 1.6vw, 20px);
+  padding: 13px 26px;
+  margin-top: 26px;
+}
+#end .gift.big {
+  margin: 6px 0 4px;
+}
+#pass {
+  position: fixed;
+  z-index: 4;
+  right: max(22px, env(safe-area-inset-right));
+  top: calc(12px + var(--st));
+  font-size: 15px;
+  line-height: 1.5;
+  padding: 7px 16px;
+  transition:
+    opacity 0.6s,
+    visibility 0.6s;
+}
+.intro #pass,
+.end #pass,
+.quiet:not(.walk) #pass {
+  opacity: 0;
+  visibility: hidden;
+}
 @media (max-width: 700px) {
   #map {
     width: 104px;
@@ -604,8 +687,51 @@ button:hover {
     object-fit: cover;
   }
 }
+@media (max-width: 700px) {
+  #pass {
+    right: auto;
+    left: 18px;
+    top: calc(48px + var(--st));
+    font-size: 14px;
+    padding: 6px 13px;
+  }
+  .walk #hint {
+    top: calc(98px + var(--st));
+  }
+  .gift.big {
+    padding: 12px 20px;
+  }
+}
+@media (max-height: 480px) {
+  #intro {
+    top: 54%;
+  }
+  #ttl {
+    margin-bottom: 8px;
+  }
+  #ttl svg {
+    height: 52px;
+  }
+  #intro .go {
+    margin: 12px 0 8px;
+  }
+  #intro small {
+    display: none;
+  }
+  .gift.big {
+    margin-top: 12px;
+    padding: 9px 20px;
+  }
+  #end {
+    gap: 10px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   * {
     transition-duration: 0.01s !important;
+  }
+  .gift,
+  .gift:after {
+    animation: none;
   }
 }
