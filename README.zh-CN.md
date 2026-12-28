@@ -1,6 +1,6 @@
 # 长安的一天
 
-[English](README.md) · [走进长安](https://a-day-in-changan.pages.dev) · [看影片](https://github.com/flowith-ai/a-day-in-changan/releases/download/v1.0.0/a-day-in-changan.mp4)
+[English](README.md) · [走进长安](https://a-day-in-changan.pages.dev) · [看影片](https://github.com/flowith-ai/a-day-in-changan/releases/download/v1.0.0/a-day-in-changan.mp4) · [在 Flowith 上打开](https://flowith.io/community/a-day-in-changan)
 
 ![清晨从西北方向看整座长安](docs/dawn.jpg)
 
@@ -21,6 +21,12 @@
 影片放到哪里都能停。镜头慢下来，你就站在那儿。可以四面看，可以从一个坊飞到另一个坊，也可以沿着西市的街往前走，经过骆驼和胡饼炉。写个名字，它会挂到街边的幌子上，跟着布的褶子走。
 
 手机浏览器就能开，不用装东西。
+
+## 在 Flowith 上打开
+
+**[在 Flowith 上打开这个项目](https://flowith.io/community/a-day-in-changan)**
+
+智能体、模型、素材和算力都在 Flowith 的一张画布上。这个项目由许多很不一样的活拼成：读考古报告、写几何、剪声音、一帧一帧查片子。放在一张画布上，它们彼此挨着，几个智能体可以同时干，每件活用最合适的模型。影片、城的尺寸、每一处的依据和源码都在里面。看到什么都可以问，也可以说说你接下来想建什么。
 
 ## 自己渲染
 

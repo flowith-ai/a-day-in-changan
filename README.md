@@ -1,6 +1,6 @@
 # A Day in Tang Chang'an
 
-[Chinese edition of this guide](README.zh-CN.md) · [Walk through the city](https://a-day-in-changan.pages.dev) · [Watch the film](https://github.com/flowith-ai/a-day-in-changan/releases/download/v1.0.0/a-day-in-changan.mp4)
+[Chinese edition of this guide](README.zh-CN.md) · [Walk through the city](https://a-day-in-changan.pages.dev) · [Watch the film](https://github.com/flowith-ai/a-day-in-changan/releases/download/v1.0.0/a-day-in-changan.mp4) · [Open it on Flowith](https://flowith.io/community/a-day-in-changan)
 
 ![The whole of Chang'an at dawn, seen from the northwest](docs/dawn.jpg)
 
@@ -21,6 +21,12 @@ This project puts the city back at full size. The film is a single flight from f
 Play the film and stop it anywhere. The camera comes to rest, and you are standing there. Look around, fly from ward to ward, or walk down the market street past the camels and the flatbread ovens. Write a name and it hangs on a shop banner, folds and all.
 
 It runs in a browser, on a phone too. Nothing to install.
+
+## Open it on Flowith
+
+**[Open the project on Flowith](https://flowith.io/community/a-day-in-changan)**
+
+Flowith keeps the agent, the models, the project files and the compute on one canvas. This project was made of many small jobs of very different kinds: reading excavation reports, writing geometry, cutting sound, checking thousands of frames. On one canvas they stay next to each other, several agents can work at once, and each job can use the model that suits it. The film, the city plan, the evidence and the source are all there. Ask about anything you see, or say what you want to build next.
 
 ## Render it
 
