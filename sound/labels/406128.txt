@@ -1,0 +1,16 @@
+0.0 chatter:0.55 speech:0.46 crowd:0.41 babble:0.27 music:0.21 person_walking:0.14 dog:0.09 door:0.08
+3.0 music:0.46 crowd:0.34 speech:0.25 chatter:0.21 singing:0.13 person_walking:0.11 percussion:0.11 door:0.10 choir_singing:0.09 plucked_string_instrument:0.08 cheering:0.08 person_shuffling:0.08 shout:0.08
+6.0 chatter:0.41 speech:0.38 harmonica:0.32 music:0.32 crowd:0.29 babble:0.19 shout:0.12 writing:0.08 water:0.08
+9.0 chatter:0.46 speech:0.44 crowd:0.38 door:0.20 babble:0.16 music:0.14 door_sliding:0.12 pig_oink:0.11
+12.0 chatter:0.65 crowd:0.52 speech:0.48 babble:0.30 bird:0.22 person_walking:0.21 person_running:0.14 music:0.13 water:0.11 crow_caw:0.11 shout:0.09 thump_thud:0.08 battle_cry:0.08
+15.0 speech:0.26 music:0.21 fowl:0.19 crowd:0.19 cat:0.18 cat_meow:0.17 dog:0.17 chatter:0.14 baby_crying:0.12 crying_sobbing:0.12 singing:0.11 person_shuffling:0.10 shout:0.10 water:0.09 chicken:0.09 babble:0.08
+18.0 chatter:0.43 speech:0.40 crowd:0.27 music:0.22 babble:0.20 rail_transport:0.13 train:0.12 drum:0.12 railroad_car:0.10 bowling_impact:0.10 laughter:0.09 subway_metro:0.09 percussion:0.09
+21.0 chatter:0.61 speech:0.44 crowd:0.42 babble:0.27 laughter:0.22 chuckle_chortle:0.18 door:0.14 music:0.14 shout:0.14 screaming:0.13 wind:0.09 water:0.09
+24.0 chatter:0.73 crowd:0.36 speech:0.34 babble:0.34 glass_clink:0.22 music:0.21 door:0.14 laughter:0.11
+27.0 speech:0.49 chatter:0.32 babble:0.20 person_walking:0.19 crowd:0.18 music:0.16 water:0.08
+30.0 chatter:0.61 speech:0.56 crowd:0.37 babble:0.34 person_walking:0.27 music:0.19
+33.0 chatter:0.49 speech:0.44 crowd:0.28 person_walking:0.20 babble:0.19 music:0.15
+36.0 chatter:0.63 laughter:0.48 speech:0.47 chuckle_chortle:0.43 crowd:0.23 music:0.16 babble:0.15 door:0.10 person_shuffling:0.09
+39.0 music:0.29 chatter:0.23 speech:0.18 crowd:0.09 bird:0.09 keyboard_musical:0.08
+42.0 crowd:0.38 music:0.37 speech:0.32 chatter:0.27 laughter:0.17 shout:0.17 babble:0.15 cheering:0.15 person_shuffling:0.14 chuckle_chortle:0.14 door:0.13 thump_thud:0.12 door_slam:0.10 plucked_string_instrument:0.09 orchestra:0.09 bowed_string_instrument:0.09 percussion:0.09 battle_cry:0.09 singing:0.08 brass_instrument:0.08
+45.0 chatter:0.51 speech:0.41 crowd:0.39 music:0.33 water:0.25 babble:0.24 singing:0.13 person_walking:0.12 wind:0.11

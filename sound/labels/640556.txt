@@ -1,0 +1,37 @@
+0.0 dog:0.68 bird_chirp_tweet:0.48 dog_bow_wow:0.44 bird_vocalization:0.43 bird:0.42 dog_bark:0.39 fowl:0.20 coyote_howl:0.14 dog_growl:0.13 dog_whimper:0.10
+3.0 rooster_crow:0.92 fowl:0.79 chicken:0.78 coyote_howl:0.60 bird:0.31 bird_vocalization:0.30 bird_chirp_tweet:0.28 chicken_cluck:0.15
+6.0 bird_vocalization:0.65 bird:0.64 bird_chirp_tweet:0.59 bird_squawk:0.17 music:0.09 wind:0.08
+9.0 dog:0.50 dog_bow_wow:0.37 dog_bark:0.35 bird:0.27 turkey_gobble:0.24 coyote_howl:0.21 bird_vocalization:0.17 bird_chirp_tweet:0.14 fowl:0.13 rail_transport:0.10 bowling_impact:0.10 dog_whimper:0.09
+12.0 dog:0.56 bird:0.53 bird_vocalization:0.46 bird_chirp_tweet:0.41 dog_bow_wow:0.38 dog_bark:0.34 wind:0.22 wind_rustling_leaves:0.18 fowl:0.18 dog_whimper:0.14 coyote_howl:0.11 bird_squawk:0.09 dog_howl:0.09 turkey_gobble:0.09
+15.0 bird:0.84 bird_vocalization:0.81 bird_chirp_tweet:0.73 bird_squawk:0.44 dog:0.33 owl_hoot:0.32 dog_bark:0.21 dog_bow_wow:0.15 wind:0.09
+18.0 rooster_crow:0.80 fowl:0.76 chicken:0.70 bird:0.32 bird_vocalization:0.28 bird_chirp_tweet:0.27 chicken_cluck:0.22
+21.0 bird:0.48 bird_vocalization:0.46 bird_chirp_tweet:0.44 fowl:0.28 turkey_gobble:0.19 insect:0.14 cricket_chirp:0.13 bird_squawk:0.12 owl_hoot:0.12 wind:0.11 train:0.09 rail_transport:0.09 rooster_crow:0.09 wind_rustling_leaves:0.09 chicken:0.09
+24.0 bird_vocalization:0.66 bird:0.65 bird_chirp_tweet:0.60 bird_squawk:0.22 wind:0.19 wind_rustling_leaves:0.16 fowl:0.14 owl_hoot:0.09
+27.0 dog:0.57 bird:0.40 dog_bow_wow:0.32 fowl:0.32 bird_vocalization:0.26 bird_chirp_tweet:0.25 dog_bark:0.25 chicken:0.16 dog_whimper:0.13 rooster_crow:0.13 dog_howl:0.11 coyote_howl:0.11
+30.0 rooster_crow:0.91 fowl:0.88 chicken:0.85 bird:0.34 chicken_cluck:0.32 bird_vocalization:0.32 bird_chirp_tweet:0.31 music:0.13
+33.0 bird_chirp_tweet:0.43 bird_vocalization:0.41 bird:0.39
+36.0 elk_bugle:0.62 bird:0.36 bird_vocalization:0.25 bird_squawk:0.24 bird_chirp_tweet:0.13 music:0.09 wind:0.09 traffic_noise:0.08
+39.0 bird:0.48 bird_vocalization:0.45 bird_squawk:0.32 bird_chirp_tweet:0.31 fowl:0.16 turkey_gobble:0.11 music:0.11 wind:0.10 owl_hoot:0.09 elk_bugle:0.08
+42.0 turkey_gobble:0.46 bird:0.34 fowl:0.33 bird_vocalization:0.32 elk_bugle:0.26 bird_squawk:0.22 bird_chirp_tweet:0.20 music:0.11 owl_hoot:0.11 whistling:0.08
+45.0 bird:0.66 bird_vocalization:0.66 bird_chirp_tweet:0.57 bird_squawk:0.31 coyote_howl:0.26 dog:0.26 owl_hoot:0.15 fowl:0.14 dog_howl:0.13 turkey_gobble:0.10 dog_bow_wow:0.10 dog_bark:0.09 music:0.09 crow_caw:0.09 wind:0.09
+48.0 bird_chirp_tweet:0.68 fowl:0.66 bird_vocalization:0.61 chicken:0.59 rooster_crow:0.55 bird:0.55 chicken_cluck:0.23 music:0.10 bird_squawk:0.08
+51.0 bird_vocalization:0.64 bird:0.59 bird_chirp_tweet:0.54 bird_squawk:0.34 elk_bugle:0.19 whistling:0.18 turkey_gobble:0.11 owl_hoot:0.10 fowl:0.08
+54.0 rooster_crow:0.98 chicken:0.95 fowl:0.93 bird_chirp_tweet:0.71 bird_vocalization:0.68 bird:0.67 chicken_cluck:0.28 elk_bugle:0.13
+57.0 bird_chirp_tweet:0.56 fowl:0.56 bird_vocalization:0.53 bird:0.49 rooster_crow:0.45 chicken:0.38 chicken_cluck:0.09 turkey_gobble:0.08
+60.0 bird_vocalization:0.53 bird:0.51 bird_chirp_tweet:0.49 fowl:0.18 bird_squawk:0.13 wind:0.10 music:0.10
+63.0 bird_vocalization:0.76 bird_chirp_tweet:0.72 bird:0.68 bird_squawk:0.25 fowl:0.21 music:0.13 wind:0.12 wind_rustling_leaves:0.09
+66.0 rooster_crow:0.95 chicken:0.90 fowl:0.90 bird_chirp_tweet:0.54 bird:0.49 bird_vocalization:0.49 chicken_cluck:0.34
+69.0 bird:0.43 bird_vocalization:0.41 bird_chirp_tweet:0.32 fowl:0.23 turkey_gobble:0.22 insect:0.19 wind:0.11 owl_hoot:0.10 bird_squawk:0.09
+72.0 bird_vocalization:0.69 bird_chirp_tweet:0.69 bird:0.63 fowl:0.10 wind:0.10 insect:0.09 music:0.09 bird_squawk:0.08 cricket_chirp:0.08
+75.0 fowl:0.37 bird_vocalization:0.34 bird:0.33 turkey_gobble:0.33 bird_chirp_tweet:0.29 wind:0.16 owl_hoot:0.11 wind_rustling_leaves:0.11 rail_transport:0.10 music:0.09 train:0.09 bird_squawk:0.09
+78.0 elk_bugle:0.73 bird:0.34 bird_vocalization:0.32 bird_chirp_tweet:0.27 fowl:0.16 bird_squawk:0.10 horse_neigh:0.09 cricket_chirp:0.08 rail_transport:0.08
+81.0 turkey_gobble:0.57 bird_vocalization:0.43 bird_chirp_tweet:0.42 fowl:0.40 bird:0.39 wind:0.12 cricket_chirp:0.11 insect:0.11 speech:0.11 owl_hoot:0.10 bird_squawk:0.09 wind_rustling_leaves:0.09
+84.0 bird_chirp_tweet:0.65 rooster_crow:0.64 bird_vocalization:0.63 bird:0.60 fowl:0.52 chicken:0.52 chicken_cluck:0.11
+87.0 bird_vocalization:0.60 bird_chirp_tweet:0.58 bird:0.55 bee_buzz:0.17 insect:0.16 fly_buzz:0.13 rail_transport:0.11 train:0.10 emergency_vehicle:0.10 music:0.09 railroad_car:0.08
+90.0 bird:0.66 bird_chirp_tweet:0.65 bird_vocalization:0.62 insect:0.34 bee_buzz:0.15 cricket_chirp:0.15 fly_buzz:0.12 wind:0.10 bird_squawk:0.09 music:0.08
+93.0 rooster_crow:0.94 fowl:0.91 chicken:0.86 bird:0.62 bird_vocalization:0.54 bird_chirp_tweet:0.50 chicken_cluck:0.26
+96.0 bird_chirp_tweet:0.63 bird_vocalization:0.63 bird:0.54 coyote_howl:0.26 dog:0.19 rooster_crow:0.16 fowl:0.13 chicken:0.12 dog_howl:0.09 bird_squawk:0.09
+99.0 bird_chirp_tweet:0.50 bird:0.49 bird_vocalization:0.46 insect:0.33 rail_transport:0.19 train:0.16 cricket_chirp:0.15 fly_buzz:0.15 fowl:0.15 railroad_car:0.11 music:0.11 mosquito_buzz:0.11 bee_buzz:0.09 bird_squawk:0.09
+102.0 fowl:0.56 rooster_crow:0.52 chicken:0.47 bird:0.39 bird_vocalization:0.35 bird_chirp_tweet:0.27 chicken_cluck:0.17 owl_hoot:0.16 elk_bugle:0.16 bird_squawk:0.10 turkey_gobble:0.08
+105.0 rooster_crow:0.77 bird_chirp_tweet:0.74 bird_vocalization:0.73 bird:0.70 chicken:0.67 fowl:0.66 chicken_cluck:0.19 speech:0.08
+108.0 bird_chirp_tweet:0.55 bird_vocalization:0.51 bird:0.50 fowl:0.30 turkey_gobble:0.28 owl_hoot:0.14 speech:0.12 wind:0.09 cricket_chirp:0.08

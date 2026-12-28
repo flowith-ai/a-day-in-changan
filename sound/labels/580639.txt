@@ -1,0 +1,56 @@
+0.0 speech:0.71 chatter:0.46 laughter:0.44 chuckle_chortle:0.36 crowd:0.29 babble:0.25 music:0.20 rail_transport:0.14 train:0.12 engine:0.10 railroad_car:0.10 bird:0.09 giggling:0.08
+3.0 speech:0.82 person_walking:0.12 laughter:0.12 music:0.08
+6.0 speech:0.60 chatter:0.42 babble:0.26 crowd:0.20 door:0.20 bird:0.18 person_walking:0.17 bird_vocalization:0.14 door_sliding:0.12 laughter:0.12 door_slam:0.12 truck:0.12 music:0.11 bird_chirp_tweet:0.09 chuckle_chortle:0.08
+9.0 speech:0.59 laughter:0.33 chatter:0.23 chuckle_chortle:0.22 babble:0.14 person_walking:0.13 music:0.11 fire:0.10 water:0.10 crowd:0.09 snicker:0.09 fire_crackle:0.08
+12.0 speech:0.48 water:0.16 laughter:0.14 chatter:0.13 fire:0.13 dishes_pots_pans:0.13 liquid_squishing:0.12 cutlery_silverware:0.12 fire_crackle:0.12 frying_food:0.11 chuckle_chortle:0.10 sink_filling_washing:0.10 liquid_dripping:0.10 playing_badminton:0.10 water_tap_faucet:0.09 babble:0.09
+15.0 speech:0.59 bird:0.33 bird_vocalization:0.30 bird_chirp_tweet:0.23 laughter:0.13 door:0.12 rail_transport:0.12 bird_flapping:0.12 train:0.10 music:0.09 pigeon_dove_coo:0.08
+18.0 speech:0.62 chatter:0.37 laughter:0.28 chuckle_chortle:0.26 babble:0.21 bird:0.18 bird_vocalization:0.16 crowd:0.14 wind:0.10 rail_transport:0.10 bird_chirp_tweet:0.09 train:0.09 music:0.09 chicken:0.09 fowl:0.08
+21.0 speech:0.75 person_walking:0.22 babble:0.22 fire:0.15 wind:0.15 bird:0.13 bicycle:0.13 fire_crackle:0.12 laughter:0.12 chatter:0.11 skiing:0.10 bird_vocalization:0.09 traffic_noise:0.08 engine:0.08
+24.0 speech:0.59 laughter:0.26 rain:0.25 water:0.22 babble:0.20 wind:0.18 bicycle:0.15 fire:0.13 person_walking:0.12 chuckle_chortle:0.12 chatter:0.10 music:0.10 fire_crackle:0.10 raindrop:0.09 tearing:0.09 truck:0.09
+27.0 speech:0.61 frying_food:0.23 water:0.20 sheep_bleat:0.19 sink_filling_washing:0.16 water_tap_faucet:0.14 music:0.12 laughter:0.11 clapping:0.10 liquid_spraying:0.10 rain:0.10 crowd:0.10 engine:0.09 chatter:0.09
+30.0 speech:0.58 laughter:0.21 music:0.17 chuckle_chortle:0.15 chatter:0.14 babble:0.13 person_shuffling:0.12 wind:0.10 sheep_bleat:0.10 engine:0.09 person_walking:0.09 door:0.09
+33.0 speech:0.45 rail_transport:0.42 train_wheels_squealing:0.41 train:0.37 railroad_car:0.36 music:0.24 train_horn:0.13 person_shuffling:0.13 engine:0.12 truck:0.11 frying_food:0.10 bus:0.10 chopping_food:0.09 singing:0.09 engine_idling:0.08
+36.0 speech:0.55 rail_transport:0.19 train:0.16 cat_meow:0.13 railroad_car:0.11 wind:0.11 cat:0.09 music:0.08 dog:0.08 babble:0.08 door_sliding:0.08
+39.0 speech:0.38 slap_smack:0.21 music:0.19 singing:0.18 laughter:0.11 finger_snapping:0.09 fire:0.09 wind:0.09 clapping:0.08 fire_crackle:0.08
+42.0 speech:0.45 door:0.18 chatter:0.16 babble:0.16 door_sliding:0.13 person_walking:0.10 crowd:0.10 person_running:0.10 horse_clip_clop:0.10 laughter:0.09 printer:0.09
+45.0 speech:0.63 fowl:0.31 goose_honk:0.23 chatter:0.21 babble:0.17 laughter:0.16 fire:0.16 bicycle:0.13 chuckle_chortle:0.12 fire_crackle:0.12 bird:0.11 crowd:0.10 duck_quack:0.09 wind:0.09
+48.0 speech:0.30 slap_smack:0.18 chatter:0.18 glass_clink:0.16 door:0.15 person_walking:0.13 crushing:0.12 fire:0.10 babble:0.09 door_sliding:0.09 music:0.09
+51.0 speech:0.50 bird:0.29 playing_volleyball:0.25 chatter:0.21 bird_vocalization:0.14 laughter:0.12 bird_chirp_tweet:0.10 crowd:0.09 music:0.09 chuckle_chortle:0.08 pigeon_dove_coo:0.08
+54.0 speech:0.48 bird:0.39 bird_vocalization:0.37 bird_chirp_tweet:0.30 laughter:0.30 chatter:0.24 chuckle_chortle:0.21 fowl:0.11 chicken:0.08 music:0.08 babble:0.08
+57.0 speech:0.46 sheep_bleat:0.23 slap_smack:0.20 laughter:0.16 door:0.13 chuckle_chortle:0.12 glass_clink:0.12 cutlery_silverware:0.10 chatter:0.10 music:0.10 thump_thud:0.09 door_sliding:0.09 dishes_pots_pans:0.08 drawer_open_close:0.08
+60.0 speech:0.54 laughter:0.23 chatter:0.19 chuckle_chortle:0.16 babble:0.16 music:0.15 water:0.14 chicken:0.09
+63.0 speech:0.64 rail_transport:0.24 train:0.23 railroad_car:0.18 door:0.13 laughter:0.12 water:0.12 glass_clink:0.10 chuckle_chortle:0.10 door_sliding:0.09 music:0.09 train_horn:0.09
+66.0 speech:0.60 rail_transport:0.27 train:0.25 railroad_car:0.19 water:0.16 playing_badminton:0.11 bird:0.10 wind:0.09 basketball_bounce:0.09 gurgling:0.08
+69.0 speech:0.83 sheep_bleat:0.68 laughter:0.20 chuckle_chortle:0.16 crowd:0.11 air_horn:0.10 chatter:0.10 music:0.09 truck:0.08
+72.0 speech:0.69 crowd:0.38 chatter:0.34 babble:0.29 laughter:0.20 fire:0.18 chuckle_chortle:0.18 fire_crackle:0.17 chewing:0.14 crumpling_crinkling:0.13 music:0.11 biting:0.10 tearing:0.09 shout:0.09
+75.0 speech:0.69 water:0.49 water_tap_faucet:0.42 sink_filling_washing:0.37 bathtub_filling_washing:0.24 gurgling:0.23 laughter:0.19 raindrop:0.19 rain:0.18 chuckle_chortle:0.12 frying_food:0.11 door:0.10 door_sliding:0.10 liquid_filling_container:0.10 music:0.09 chatter:0.08
+78.0 slap_smack:0.46 speech:0.44 finger_snapping:0.19 chatter:0.12 person_shuffling:0.12 laughter:0.11 clapping:0.09 liquid_spraying:0.08 chuckle_chortle:0.08 person_walking:0.08
+81.0 speech:0.57 chatter:0.31 laughter:0.23 babble:0.21 bird:0.18 chuckle_chortle:0.16 cricket_chirp:0.15 crowd:0.14 insect:0.13 bird_vocalization:0.11 bird_chirp_tweet:0.09
+84.0 speech:0.69 water:0.21 sheep_bleat:0.19 laughter:0.15 chatter:0.15 babble:0.13 door:0.09
+87.0 speech:0.66 cow_moo:0.25 babble:0.21 dog:0.15 water:0.13 person_walking:0.11 sheep_bleat:0.11 chatter:0.10 door_sliding:0.09 door:0.09
+90.0 speech:0.77 crowd:0.16 shout:0.14 babble:0.13 engine:0.13 laughter:0.12 music:0.11 chatter:0.11 water:0.09 screaming:0.08
+93.0 speech:0.67 laughter:0.29 chuckle_chortle:0.22 bus:0.21 chatter:0.16 babble:0.14 wind:0.13 traffic_noise:0.13 music:0.12 water:0.11 rail_transport:0.10 train:0.09 screaming:0.09 wind_noise_microphone:0.08
+96.0 speech:0.77 frying_food:0.36 water:0.33 rain:0.23 water_tap_faucet:0.15 bathtub_filling_washing:0.14 sink_filling_washing:0.13 liquid_spraying:0.12 raindrop:0.10 laughter:0.09
+99.0 speech:0.85 water:0.40 frying_food:0.27 dishes_pots_pans:0.22 bell:0.20 water_tap_faucet:0.19 glass_clink:0.19 rain:0.16 laughter:0.16 cutlery_silverware:0.15 sink_filling_washing:0.14 raindrop:0.12 cowbell:0.09 chuckle_chortle:0.09
+102.0 speech:0.63 tearing:0.12 crumpling_crinkling:0.11 engine:0.10 laughter:0.09 truck:0.09 water:0.09 wind:0.09 fire:0.09 music:0.08
+105.0 speech:0.48 music:0.15 wind:0.12 water:0.11 boom:0.11 engine:0.10 rail_transport:0.09 eruption:0.09
+108.0 speech:0.43 bird:0.33 bird_vocalization:0.20 tearing:0.17 fowl:0.13 chicken:0.10 bird_chirp_tweet:0.10 snake_rattle:0.10 crumpling_crinkling:0.09 wind:0.09 person_walking:0.08 music:0.08
+111.0 speech:0.66 music:0.19 telephone:0.19 laughter:0.17 babble:0.16 screaming:0.16 telephone_bell_ringing:0.15 water:0.14 cricket_chirp:0.13 alarm_clock:0.10
+114.0 speech:0.81 insect:0.39 cricket_chirp:0.25 person_walking:0.21 door:0.11 music:0.10 laughter:0.10 wind:0.09 fly_buzz:0.09
+117.0 speech:0.40 insect:0.32 music:0.23 cricket_chirp:0.21 person_shuffling:0.18 chatter:0.17 water:0.14 babble:0.12 crowd:0.11 laughter:0.10 wind:0.09 person_walking:0.09
+120.0 speech:0.54 music:0.25 train:0.23 rail_transport:0.22 railroad_car:0.19 water:0.18 laughter:0.15 truck:0.14 engine:0.12 bus:0.12 traffic_noise:0.10 rattle_instrument:0.09 percussion:0.09 train_horn:0.09 engine_idling:0.08
+123.0 speech:0.47 insect:0.31 cricket_chirp:0.28 chatter:0.25 crowd:0.22 laughter:0.22 babble:0.20 music:0.12 water:0.12 shout:0.11 chuckle_chortle:0.11 screaming:0.08
+126.0 speech:0.33 music:0.26 insect:0.22 cricket_chirp:0.17 cat:0.10 wind:0.10 dog:0.09 babble:0.09
+129.0 speech:0.47 insect:0.33 cricket_chirp:0.32 sheep_bleat:0.25 laughter:0.20 crowd:0.19 music:0.17 babble:0.10 chatter:0.10 shout:0.09
+132.0 speech:0.64 music:0.21 cat:0.16 cat_meow:0.12 bus:0.09 babble:0.09 telephone:0.08 door:0.08 rail_transport:0.08
+135.0 speech:0.78 laughter:0.16 person_walking:0.12 cat:0.10 babble:0.09 insect:0.09 cat_meow:0.09 wind:0.08 chatter:0.08 crowd:0.08 bird:0.08
+138.0 speech:0.72 babble:0.16 water:0.14 telephone:0.11 rail_transport:0.11 train:0.11 person_walking:0.10 insect:0.09 cricket_chirp:0.09 chatter:0.09
+141.0 person_shuffling:0.36 speech:0.35 music:0.29 wind:0.10 water:0.09 laughter:0.09
+144.0 door:0.44 speech:0.35 door_sliding:0.34 door_slam:0.22 cricket_chirp:0.16 engine:0.13 insect:0.11 bus:0.10 mechanical_fan:0.10 truck:0.09 rail_transport:0.08 music:0.08
+147.0 speech:0.76 person_walking:0.22 person_running:0.13 thump_thud:0.12 water:0.11 music:0.11 laughter:0.10 person_shuffling:0.10 wind:0.10 horse_clip_clop:0.09 chatter:0.09 door:0.09 shout:0.09 babble:0.08
+150.0 speech:0.74 water:0.45 water_tap_faucet:0.39 sink_filling_washing:0.34 bathtub_filling_washing:0.27 frying_food:0.26 music:0.20 gurgling:0.16 liquid_filling_container:0.14 babble:0.13 chatter:0.12 rain:0.10 boiling:0.08
+153.0 speech:0.68 water:0.27 babble:0.16 rain:0.15 laughter:0.14 music:0.14 chatter:0.10 liquid_splashing:0.10 person_walking:0.09 bicycle:0.08 raindrop:0.08 liquid_sloshing:0.08
+156.0 speech:0.68 insect:0.29 cricket_chirp:0.18 bee_buzz:0.14 fly_buzz:0.13 water:0.12 music:0.11
+159.0 speech:0.34 laughter:0.27 babble:0.15 water:0.14 fowl:0.14 chicken:0.11 rain:0.10 snicker:0.10 insect:0.10 giggling:0.09 crying_sobbing:0.09
+162.0 speech:0.46 water:0.23 rain:0.16 traffic_noise:0.16 door:0.14 bus:0.13 clapping:0.11 waterfall:0.11 truck:0.10 wind:0.10
+165.0 water:0.32 traffic_noise:0.31 truck:0.23 wind:0.23 bus:0.22 ocean:0.18 sea_waves:0.18 rain:0.15 engine:0.13 car_passing_by:0.12 wind_noise_microphone:0.12 door_sliding:0.11 door:0.11

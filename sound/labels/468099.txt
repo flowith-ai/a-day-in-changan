@@ -1,0 +1,4 @@
+0.0 screaming:0.44 whistling:0.31 music:0.20 speech:0.18 laughter:0.18 elk_bugle:0.12 bird:0.10 dog_whimper:0.09 crying_sobbing:0.09 giggling:0.08
+3.0 speech:0.31 screaming:0.29 shout:0.28 dog:0.21 yell:0.21 telephone:0.20 music:0.15 dog_bow_wow:0.13 laughter:0.12 telephone_bell_ringing:0.10 bird:0.09 dog_growl:0.08 battle_cry:0.08 dog_bark:0.08
+6.0 bird:0.35 bird_vocalization:0.29 speech:0.28 bird_chirp_tweet:0.19 fowl:0.14 door:0.13 rooster_crow:0.12 thump_thud:0.11 chicken:0.10
+9.0 telephone:0.74 telephone_bell_ringing:0.72 speech:0.37 music:0.21 bird:0.15 ringtone:0.13 bird_vocalization:0.09

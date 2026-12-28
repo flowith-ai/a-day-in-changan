@@ -1,0 +1,80 @@
+0.0 chatter:0.51 speech:0.36 crowd:0.28 babble:0.27 music:0.24 basketball_bounce:0.13 brass_instrument:0.12 wind_instrument:0.11 trombone:0.09 bassoon:0.09 foghorn:0.08
+3.0 speech:0.66 chatter:0.48 crowd:0.42 babble:0.30 person_walking:0.16 person_running:0.13 music:0.12 tick:0.12 tick_tock:0.11 shout:0.10
+6.0 fly_buzz:0.55 chatter:0.47 speech:0.47 insect:0.46 bee_buzz:0.39 babble:0.31 mosquito_buzz:0.24 crowd:0.15 music:0.11
+9.0 chatter:0.44 speech:0.41 music:0.38 bell:0.32 babble:0.26 tick_tock:0.23 glass_clink:0.22 tick:0.22 mallet_percussion:0.19 clock:0.19 crowd:0.18 percussion:0.16 chime:0.15 marimba_xylophone:0.14 glockenspiel:0.13 person_walking:0.12 wind_chime:0.11 cowbell:0.08 cutlery_silverware:0.08
+12.0 music:0.34 chatter:0.31 crowd:0.31 speech:0.31 plucked_string_instrument:0.17 babble:0.12 cutlery_silverware:0.12 dishes_pots_pans:0.12 ukulele:0.11 glass_clink:0.10 chopping_food:0.09
+15.0 speech:0.43 chatter:0.33 music:0.23 crowd:0.21 babble:0.21 person_walking:0.18 glass_clink:0.15 cutlery_silverware:0.12 brass_instrument:0.11 dishes_pots_pans:0.11
+18.0 speech:0.52 chatter:0.39 crowd:0.20 babble:0.20 water:0.17 person_running:0.17 person_walking:0.17 playing_volleyball:0.12 music:0.10 thump_thud:0.09
+21.0 speech:0.35 horse_clip_clop:0.20 bird:0.15 person_running:0.13 chatter:0.12 cutlery_silverware:0.09
+24.0 chatter:0.47 speech:0.40 babble:0.26 crowd:0.21 music:0.21
+27.0 speech:0.57 chatter:0.45 babble:0.28 crowd:0.24 bird:0.21 music:0.15 bird_vocalization:0.14 insect:0.12 bird_chirp_tweet:0.09 person_walking:0.09 wind:0.08 bee_buzz:0.08
+30.0 chatter:0.61 speech:0.40 babble:0.38 crowd:0.35 bird:0.31 person_walking:0.18 bird_vocalization:0.17 bird_chirp_tweet:0.16 fowl:0.10 music:0.09 pigeon_dove_coo:0.08
+33.0 speech:0.37 chatter:0.34 water:0.28 babble:0.27 crowd:0.27 music:0.17 stream_burbling:0.14 wind:0.14 waterfall:0.11 bird:0.10
+36.0 chatter:0.35 fowl:0.23 speech:0.23 chicken:0.22 bird:0.21 crowd:0.18 bird_vocalization:0.15 music:0.14 chicken_cluck:0.12 rooster_crow:0.12 babble:0.11 bird_chirp_tweet:0.11
+39.0 chatter:0.46 speech:0.46 sheep_bleat:0.28 babble:0.28 cowbell:0.27 crowd:0.22 bell:0.22 music:0.18 bee_buzz:0.13 insect:0.13 person_walking:0.10 fly_buzz:0.10 cutlery_silverware:0.10
+42.0 speech:0.48 chatter:0.45 babble:0.44 crowd:0.15 fowl:0.12 water:0.11 music:0.08
+45.0 speech:0.41 chatter:0.20 horse_clip_clop:0.15 bird:0.14 babble:0.14 person_walking:0.11 music:0.09 tick_tock:0.09 crowd:0.09
+48.0 speech:0.46 babble:0.25 chatter:0.21 water:0.17 wind:0.15 crowd:0.12 wind_noise_microphone:0.11 ocean:0.11 music:0.10 sea_waves:0.08
+51.0 speech:0.28 chatter:0.27 babble:0.27 water:0.25 music:0.12 stream_burbling:0.12 crowd:0.11 wind:0.11 ocean:0.09 boat_water_vehicle:0.09
+54.0 sheep_bleat:0.44 speech:0.38 chatter:0.19 babble:0.14 music:0.13
+57.0 chatter:0.38 speech:0.27 babble:0.27 bird:0.19 water:0.14 crowd:0.14 wind:0.10 bird_vocalization:0.09
+60.0 speech:0.44 babble:0.33 chatter:0.33 crowd:0.22 music:0.18 water:0.13 wind:0.09
+63.0 chatter:0.53 speech:0.43 babble:0.35 crowd:0.29 person_walking:0.16 music:0.15 wind:0.13 water:0.09
+66.0 chatter:0.42 speech:0.34 music:0.34 crowd:0.27 babble:0.24 brass_instrument:0.18 bell:0.17 trombone:0.16 wind_instrument:0.14 person_walking:0.12 water:0.12 french_horn:0.09
+69.0 bell:0.54 babble:0.41 chatter:0.40 speech:0.32 cowbell:0.32 crowd:0.29 music:0.18 chime:0.14 wind_chime:0.14 sheep_bleat:0.14 water:0.13
+72.0 chatter:0.49 speech:0.27 bird:0.26 crowd:0.23 music:0.19 babble:0.17 bird_vocalization:0.14 glass_clink:0.11 bird_chirp_tweet:0.10 pigeon_dove_coo:0.09
+75.0 speech:0.52 chatter:0.50 babble:0.38 crowd:0.31 cowbell:0.25 bell:0.23 music:0.22 person_walking:0.09
+78.0 speech:0.52 chatter:0.45 babble:0.42 cowbell:0.29 crowd:0.28 bell:0.27 glass_clink:0.19 music:0.18 tick:0.15 tick_tock:0.15 cutlery_silverware:0.14 clock:0.14 dishes_pots_pans:0.13 chime:0.11 wind_chime:0.09 laughter:0.08 horse_clip_clop:0.08
+81.0 sheep_bleat:0.83 chatter:0.56 speech:0.50 babble:0.39 crowd:0.23 music:0.18
+84.0 speech:0.49 chatter:0.37 crowd:0.29 babble:0.22 music:0.20 cutlery_silverware:0.19 glass_clink:0.18 cowbell:0.17 person_walking:0.17 dishes_pots_pans:0.16 bell:0.11 tick_tock:0.11 tick:0.10
+87.0 chatter:0.57 speech:0.39 music:0.33 cowbell:0.28 crowd:0.25 glass_clink:0.25 bell:0.24 cutlery_silverware:0.22 plucked_string_instrument:0.19 dishes_pots_pans:0.18 babble:0.12 mallet_percussion:0.09
+90.0 chatter:0.43 speech:0.35 bird:0.33 bird_vocalization:0.22 crowd:0.19 bird_chirp_tweet:0.19 babble:0.17 music:0.14
+93.0 chatter:0.27 speech:0.25 bird:0.19 basketball_bounce:0.16 music:0.10
+96.0 chatter:0.29 crowd:0.27 speech:0.24 music:0.24 babble:0.18 person_running:0.13 person_walking:0.10 bell:0.09 door:0.08
+99.0 chatter:0.38 bird:0.34 babble:0.33 bird_vocalization:0.30 speech:0.25 bird_chirp_tweet:0.21 crowd:0.16 music:0.13 horse_clip_clop:0.12 water:0.10 bird_squawk:0.10 person_running:0.08 boat_water_vehicle:0.08
+102.0 bird_vocalization:0.59 bird:0.58 bird_chirp_tweet:0.45 chatter:0.43 speech:0.24 fowl:0.23 bird_squawk:0.18 babble:0.13 chicken:0.10
+105.0 chatter:0.44 speech:0.31 babble:0.21 crowd:0.17 person_walking:0.15 water:0.12 horse_clip_clop:0.12
+108.0 chatter:0.46 speech:0.41 water:0.33 babble:0.28 crowd:0.19 stream_burbling:0.15 person_walking:0.13 liquid_sloshing:0.12 waterfall:0.10 music:0.10 liquid_splashing:0.10 wind:0.09
+111.0 chatter:0.46 speech:0.39 water:0.36 babble:0.32 stream_burbling:0.23 crowd:0.20 liquid_sloshing:0.15 music:0.14 liquid_splashing:0.12 boat_water_vehicle:0.11 gurgling:0.10 wind:0.09 ocean:0.08 waterfall:0.08
+114.0 speech:0.43 chatter:0.33 babble:0.21 water:0.16 crowd:0.13 music:0.12
+117.0 chatter:0.53 speech:0.42 babble:0.31 insect:0.22 person_running:0.21 fly_buzz:0.17 crowd:0.14 bee_buzz:0.14 person_walking:0.12 music:0.11
+120.0 speech:0.38 water:0.31 chatter:0.29 liquid_splashing:0.17 crowd:0.14 liquid_sloshing:0.13 music:0.13 stream_burbling:0.13 gurgling:0.10 person_running:0.10 babble:0.10
+123.0 chatter:0.39 speech:0.35 water:0.34 crowd:0.27 music:0.24 babble:0.24 stream_burbling:0.16 liquid_sloshing:0.16 liquid_splashing:0.12 gurgling:0.10 waterfall:0.08
+126.0 chatter:0.55 babble:0.33 speech:0.32 crowd:0.31 bird:0.20 dog:0.20 music:0.15 bird_vocalization:0.11 bird_chirp_tweet:0.09
+129.0 speech:0.48 babble:0.29 chatter:0.25 liquid_splashing:0.19 crowd:0.19 liquid_sloshing:0.17 bird:0.15 water:0.13 music:0.13 fowl:0.13
+132.0 speech:0.50 person_running:0.40 chatter:0.29 crowd:0.23 water:0.16 babble:0.14 liquid_sloshing:0.14 music:0.10 person_walking:0.08
+135.0 speech:0.33 chatter:0.27 music:0.23 liquid_sloshing:0.22 babble:0.21 crowd:0.20 person_running:0.19 water:0.17 plucked_string_instrument:0.16 bell:0.14 guitar:0.12 liquid_splashing:0.11 bird:0.10 person_walking:0.10 guitar_strum:0.08
+138.0 chatter:0.45 speech:0.35 crowd:0.26 babble:0.25 music:0.17 fireworks:0.10 dishes_pots_pans:0.09
+141.0 crowd:0.47 chatter:0.38 booing:0.34 battle_cry:0.31 speech:0.25 babble:0.22 basketball_bounce:0.21 bell:0.18 person_running:0.17 music:0.16 person_walking:0.16 door:0.14 cheering:0.13 shout:0.13 playing_volleyball:0.11 chime:0.10 wind_chime:0.08
+144.0 chatter:0.69 speech:0.41 crowd:0.36 babble:0.27 water:0.17 music:0.11 boiling:0.09 dishes_pots_pans:0.08
+147.0 chatter:0.39 speech:0.33 person_walking:0.25 music:0.24 crowd:0.21 babble:0.21 horse_clip_clop:0.18 basketball_bounce:0.14 playing_volleyball:0.12 person_running:0.10
+150.0 speech:0.50 chatter:0.33 music:0.32 crowd:0.29 babble:0.21 water:0.20 liquid_sloshing:0.13 wind_instrument:0.11
+153.0 music:0.49 chatter:0.41 speech:0.32 brass_instrument:0.29 crowd:0.27 babble:0.21 person_walking:0.18 wind_instrument:0.18 person_running:0.18 trombone:0.13 french_horn:0.11 trumpet:0.09 horse_clip_clop:0.09
+156.0 speech:0.47 chatter:0.41 tick:0.23 tick_tock:0.23 crowd:0.20 babble:0.19 clock:0.18 person_walking:0.12 music:0.10 water:0.09 liquid_sloshing:0.09
+159.0 speech:0.48 music:0.36 chatter:0.24 water:0.24 crowd:0.21 percussion:0.17 babble:0.17 liquid_sloshing:0.16 tick_tock:0.14 tick:0.13 liquid_splashing:0.09 mallet_percussion:0.09 gurgling:0.08
+162.0 chatter:0.45 crowd:0.39 speech:0.37 babble:0.28 tick:0.28 tick_tock:0.26 clock:0.21 person_walking:0.18 person_running:0.15 music:0.12
+165.0 chatter:0.38 speech:0.29 music:0.25 babble:0.22 crowd:0.22 tick_tock:0.22 tick:0.22 clock:0.19 water:0.13 bell:0.10 percussion:0.09 liquid_sloshing:0.08
+168.0 chatter:0.56 speech:0.42 crowd:0.34 tick_tock:0.32 tick:0.31 clock:0.23 babble:0.18 music:0.16 bird:0.10 person_running:0.10 person_walking:0.08
+171.0 chatter:0.70 crowd:0.57 babble:0.47 speech:0.43 door:0.30 door_slam:0.22 music:0.18 person_walking:0.16 cheering:0.10 thump_thud:0.10 shout:0.09
+174.0 chatter:0.83 crowd:0.60 babble:0.41 speech:0.37 music:0.18 shout:0.10 laughter:0.10
+177.0 babble:0.47 chatter:0.47 speech:0.39 crowd:0.38 music:0.32 brass_instrument:0.12 wind_instrument:0.10 person_walking:0.08
+180.0 chatter:0.47 crowd:0.45 speech:0.39 babble:0.37 music:0.24 person_walking:0.15 wind_instrument:0.12 person_running:0.11 shout:0.09 brass_instrument:0.08 cheering:0.08
+183.0 speech:0.51 chatter:0.32 babble:0.28 crowd:0.24 water:0.15 music:0.15 person_running:0.11 wind:0.09 person_walking:0.08 brass_instrument:0.08
+186.0 crowd:0.52 chatter:0.51 speech:0.27 babble:0.27 battle_cry:0.16 shout:0.16 cheering:0.14 booing:0.13 music:0.12 bird:0.10
+189.0 chatter:0.51 crowd:0.35 babble:0.33 speech:0.27 music:0.17 person_running:0.14 playing_volleyball:0.14 horse_clip_clop:0.13 person_walking:0.11 bird:0.09 horse_neigh:0.08
+192.0 chatter:0.54 speech:0.45 crowd:0.45 babble:0.33 music:0.26 battle_cry:0.08 keyboard_musical:0.08
+195.0 chatter:0.69 babble:0.44 crowd:0.33 laughter:0.28 speech:0.21 bird:0.15 music:0.15 chuckle_chortle:0.13 bird_vocalization:0.09 snicker:0.09 wind:0.09
+198.0 chatter:0.76 crowd:0.51 speech:0.50 babble:0.33 music:0.20
+201.0 chatter:0.44 crowd:0.41 speech:0.38 babble:0.27 music:0.21 laughter:0.12 person_walking:0.11 person_running:0.09
+204.0 chatter:0.46 speech:0.36 crowd:0.29 person_walking:0.26 babble:0.25 music:0.24 person_running:0.14
+207.0 chatter:0.38 crowd:0.33 speech:0.32 water:0.23 babble:0.22 music:0.16 glass_clink:0.09
+210.0 chatter:0.40 speech:0.38 crowd:0.31 music:0.29 babble:0.25 brass_instrument:0.18 trombone:0.14 wind_instrument:0.10 french_horn:0.09 keyboard_musical:0.08
+213.0 chatter:0.41 crowd:0.31 speech:0.30 bird:0.26 fowl:0.24 bird_vocalization:0.22 chicken:0.20 chicken_cluck:0.15 person_running:0.15 bird_chirp_tweet:0.14 pigeon_dove_coo:0.13 person_walking:0.12 babble:0.11 music:0.11 rooster_crow:0.09 horse_clip_clop:0.09
+216.0 chatter:0.55 speech:0.31 crowd:0.27 babble:0.24 bird:0.15 music:0.13 water:0.11 laughter:0.10
+219.0 chatter:0.45 crowd:0.31 babble:0.30 speech:0.27 bird:0.23 bird_vocalization:0.17 bird_chirp_tweet:0.14 water:0.13 person_running:0.11 music:0.11 wind:0.10 person_walking:0.08
+222.0 playing_badminton:0.70 chatter:0.39 speech:0.25 basketball_bounce:0.23 crowd:0.15 music:0.09
+225.0 speech:0.51 chatter:0.43 crowd:0.30 babble:0.29 music:0.15 person_walking:0.14 bird:0.13
+228.0 chatter:0.50 crowd:0.32 speech:0.31 music:0.26 babble:0.24 tick_tock:0.10 tick:0.09 person_running:0.09
+231.0 chicken:0.35 fowl:0.33 chatter:0.29 crowd:0.29 rooster_crow:0.25 music:0.22 chicken_cluck:0.20 speech:0.18 bird:0.14 babble:0.11 water:0.09
+234.0 chatter:0.45 speech:0.42 crowd:0.40 music:0.34 babble:0.21 glass_clink:0.19 person_walking:0.14 plucked_string_instrument:0.14 cutlery_silverware:0.11 dishes_pots_pans:0.10
+237.0 chatter:0.51 crowd:0.41 music:0.37 babble:0.36 speech:0.33 brass_instrument:0.23 wind_instrument:0.17 trombone:0.15 french_horn:0.11 person_walking:0.08

@@ -1,0 +1,40 @@
+0.0 chatter:0.58 speech:0.36 babble:0.36 crowd:0.25 music:0.13 person_walking:0.10 water:0.10 wind:0.08
+3.0 chatter:0.57 speech:0.50 babble:0.34 crowd:0.28 person_running:0.17 person_walking:0.15 music:0.11 fireworks:0.11
+6.0 speech:0.57 chatter:0.46 babble:0.36 crowd:0.22 lion_roar:0.10 music:0.10 person_walking:0.10
+9.0 speech:0.59 chatter:0.48 babble:0.25 music:0.16 crowd:0.15 person_running:0.11 playing_volleyball:0.10
+12.0 speech:0.58 chatter:0.21 dog:0.15 fly_buzz:0.10 music:0.09 insect:0.09
+15.0 speech:0.53 person_walking:0.47 chatter:0.34 babble:0.32 crowd:0.18 person_running:0.15 wind:0.15 horse_clip_clop:0.10 music:0.09 wind_noise_microphone:0.09 gunshot_gunfire:0.09
+18.0 chatter:0.70 babble:0.46 speech:0.44 crowd:0.40 person_walking:0.31 horse_clip_clop:0.30 horse_neigh:0.18 person_running:0.14 bird:0.10
+21.0 chatter:0.68 babble:0.50 speech:0.43 crowd:0.32 person_walking:0.17 music:0.12 person_running:0.10
+24.0 chatter:0.58 speech:0.38 crowd:0.28 babble:0.23 person_walking:0.19 music:0.15 person_running:0.14 playing_volleyball:0.10
+27.0 chatter:0.77 speech:0.56 babble:0.49 person_walking:0.30 crowd:0.27 music:0.15
+30.0 speech:0.57 chatter:0.52 babble:0.41 crowd:0.34 person_walking:0.27 person_running:0.27 music:0.14 horse_clip_clop:0.09
+33.0 chatter:0.60 speech:0.52 babble:0.31 crowd:0.28 person_running:0.26 person_walking:0.19
+36.0 speech:0.61 chatter:0.58 babble:0.33 crowd:0.27 playing_volleyball:0.20 music:0.11 person_running:0.09
+39.0 speech:0.47 person_walking:0.10 playing_volleyball:0.09 chatter:0.09 babble:0.08
+42.0 chatter:0.68 babble:0.58 speech:0.48 person_walking:0.40 crowd:0.33 person_running:0.12 wind:0.12 music:0.11
+45.0 chatter:0.55 person_running:0.50 speech:0.47 person_walking:0.47 crowd:0.28 babble:0.26 horse_clip_clop:0.14 music:0.13
+48.0 chatter:0.65 speech:0.53 babble:0.43 crowd:0.40 music:0.33 person_walking:0.13
+51.0 chatter:0.74 speech:0.45 babble:0.45 crowd:0.39 person_walking:0.21 music:0.15 person_running:0.11
+54.0 chatter:0.76 speech:0.44 crowd:0.40 music:0.39 babble:0.31 plucked_string_instrument:0.12 person_running:0.12 keyboard_musical:0.10 person_walking:0.08 guitar:0.08
+57.0 speech:0.49 chatter:0.35 babble:0.27 person_walking:0.21 door:0.16 person_running:0.12 crowd:0.09 music:0.08
+60.0 speech:0.44 chatter:0.40 babble:0.38 horse_clip_clop:0.29 person_running:0.16 horse_neigh:0.14 crowd:0.14 bird:0.13 dog:0.12 person_walking:0.12
+63.0 chatter:0.51 speech:0.38 music:0.37 babble:0.34 crowd:0.25 dog:0.14 person_running:0.14 person_walking:0.12 percussion:0.11 plucked_string_instrument:0.10 person_shuffling:0.10 drum:0.09 skiing:0.08 guitar:0.08
+66.0 speech:0.85 chatter:0.44 babble:0.37 skateboard:0.30 bowling_impact:0.16 crowd:0.12 music:0.11
+69.0 chatter:0.70 speech:0.35 bird:0.30 babble:0.30 crowd:0.26 pigeon_dove_coo:0.17 music:0.13 bird_vocalization:0.12
+72.0 chatter:0.70 babble:0.46 speech:0.44 crowd:0.35 music:0.21 person_walking:0.11
+75.0 chatter:0.47 speech:0.47 babble:0.40 person_running:0.23 person_walking:0.23 crowd:0.17 horse_clip_clop:0.10 laughter:0.09
+78.0 chatter:0.71 speech:0.49 person_running:0.42 babble:0.42 person_walking:0.40 crowd:0.35 horse_clip_clop:0.27
+81.0 chatter:0.60 speech:0.53 babble:0.33 crowd:0.23 person_walking:0.22 door:0.16 music:0.10 person_running:0.09
+84.0 chatter:0.68 speech:0.49 crowd:0.39 babble:0.29 music:0.23 person_walking:0.15
+87.0 speech:0.40 playing_volleyball:0.38 chatter:0.36 chopping_food:0.24 crowd:0.18 babble:0.18 music:0.16 chopping_wood:0.10
+90.0 chatter:0.44 speech:0.31 crowd:0.25 babble:0.17 music:0.17 fireworks:0.13 bird:0.08
+93.0 playing_volleyball:0.31 speech:0.28 chatter:0.18 music:0.13 crowd:0.09
+96.0 chatter:0.75 speech:0.44 babble:0.37 crowd:0.31 bird:0.23 bird_vocalization:0.11 fowl:0.10 music:0.09
+99.0 chatter:0.72 speech:0.40 babble:0.39 music:0.21 crowd:0.16 laughter:0.11
+102.0 chatter:0.86 speech:0.61 babble:0.54 crowd:0.51 music:0.13 laughter:0.10
+105.0 chatter:0.71 speech:0.53 babble:0.50 crowd:0.30 music:0.11
+108.0 chatter:0.77 speech:0.50 babble:0.42 crowd:0.39 bird:0.22 laughter:0.14 pigeon_dove_coo:0.10
+111.0 chatter:0.68 speech:0.43 crowd:0.37 person_walking:0.36 babble:0.36 person_running:0.18 music:0.15 horse_clip_clop:0.09
+114.0 chatter:0.41 cough:0.36 speech:0.31 babble:0.22 whale_vocalization:0.15 bird:0.14 crowd:0.13 sneeze:0.12 music:0.11 pigeon_dove_coo:0.10 nose_blowing:0.09
+117.0 chatter:0.58 speech:0.47 music:0.39 babble:0.28 crowd:0.25 person_running:0.17 wind_instrument:0.12 horse_clip_clop:0.12 brass_instrument:0.11 person_walking:0.11 keyboard_musical:0.09

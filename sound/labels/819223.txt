@@ -1,0 +1,40 @@
+0.0 speech:0.50 babble:0.47 chatter:0.46 wind:0.17 cat_meow:0.17 crowd:0.17 cat:0.16 music:0.15 person_walking:0.14 water:0.14 wind_noise_microphone:0.14 crying_sobbing:0.11 baby_crying:0.11 ocean:0.10 laughter:0.10
+3.0 babble:0.52 chatter:0.51 speech:0.44 crowd:0.34 person_walking:0.14 wind:0.13 music:0.12 boat_water_vehicle:0.11 wind_noise_microphone:0.10
+6.0 speech:0.56 babble:0.46 chatter:0.34 boat_water_vehicle:0.20 dog:0.15 crowd:0.15 person_walking:0.15 wind:0.14 wind_noise_microphone:0.13 water:0.11 sailing:0.10 dog_bow_wow:0.09 liquid_sloshing:0.08
+9.0 babble:0.50 speech:0.49 chatter:0.42 crowd:0.29 boat_water_vehicle:0.16 wind:0.15 person_walking:0.13 wind_noise_microphone:0.13 person_running:0.10 sailing:0.09 music:0.08
+12.0 speech:0.46 chatter:0.32 person_running:0.27 babble:0.26 person_walking:0.25 crowd:0.17 music:0.11 horse_clip_clop:0.09
+15.0 chatter:0.64 person_walking:0.59 babble:0.56 person_running:0.41 speech:0.38 crowd:0.35 music:0.12 writing:0.10 wind:0.09
+18.0 chatter:0.64 babble:0.43 speech:0.40 fowl:0.26 crowd:0.22 bird:0.22 laughter:0.17 duck_quack:0.13 bird_vocalization:0.09 music:0.09 chuckle_chortle:0.09
+21.0 speech:0.63 chatter:0.58 babble:0.49 crowd:0.25 laughter:0.15 music:0.10 person_walking:0.09
+24.0 speech:0.69 laughter:0.26 liquid_splashing:0.13 rail_transport:0.13 train:0.12 railroad_car:0.11 giggling:0.11 water:0.11 babble:0.10 liquid_sloshing:0.10 person_walking:0.09 chuckle_chortle:0.09 belly_laugh:0.09
+27.0 speech:0.46 chatter:0.45 babble:0.34 crowd:0.33 person_walking:0.32 person_running:0.29 horse_clip_clop:0.28 music:0.26 percussion:0.08
+30.0 chatter:0.37 speech:0.34 babble:0.30 dog:0.24 laughter:0.19 person_walking:0.17 crowd:0.17 person_running:0.12 chuckle_chortle:0.12 dog_whimper:0.10 door:0.10 wind:0.09 horse_clip_clop:0.08
+33.0 chatter:0.74 speech:0.51 babble:0.47 crowd:0.41 music:0.20 person_walking:0.14
+36.0 speech:0.49 person_walking:0.33 person_running:0.20 horse_clip_clop:0.18 playing_tennis:0.18 chatter:0.15 crowd:0.10 babble:0.09
+39.0 speech:0.57 rail_transport:0.25 babble:0.25 train:0.23 chatter:0.23 railroad_car:0.19 crowd:0.13 music:0.12 person_running:0.11 wind:0.09 boat_water_vehicle:0.08 bird:0.08
+42.0 speech:0.69 person_running:0.35 babble:0.34 person_walking:0.33 chatter:0.29 music:0.27 crowd:0.21 plucked_string_instrument:0.13 guitar:0.10 horse_clip_clop:0.09
+45.0 chatter:0.57 babble:0.35 person_walking:0.34 speech:0.34 crowd:0.26 bird:0.25 horse_clip_clop:0.22 person_running:0.16 bird_vocalization:0.14 horse_neigh:0.12 music:0.11
+48.0 babble:0.49 speech:0.38 chatter:0.31 person_walking:0.16 crowd:0.13 zipper:0.09
+51.0 chatter:0.56 speech:0.56 babble:0.49 person_running:0.33 crowd:0.30 person_walking:0.29 music:0.15 horse_clip_clop:0.10 wind:0.08
+54.0 speech:0.56 chatter:0.48 babble:0.32 fireworks:0.26 person_walking:0.24 crowd:0.21 person_running:0.16 firecracker:0.12 playing_volleyball:0.12 playing_tennis:0.11 music:0.10
+57.0 speech:0.56 person_running:0.43 chatter:0.41 babble:0.37 person_walking:0.31 crowd:0.23 horse_clip_clop:0.13 playing_tennis:0.10 chopping_food:0.09 music:0.09
+60.0 speech:0.39 person_walking:0.36 babble:0.24 wind:0.18 chatter:0.13 wind_noise_microphone:0.11 water:0.10 person_running:0.10 music:0.09 boat_water_vehicle:0.09 laughter:0.09 gunshot_gunfire:0.09 door:0.08
+63.0 speech:0.37 babble:0.27 chatter:0.24 music:0.24 person_running:0.17 crowd:0.16 plucked_string_instrument:0.15 playing_volleyball:0.13 horse_clip_clop:0.12 person_walking:0.12 guitar:0.11
+66.0 speech:0.55 person_walking:0.40 chatter:0.39 babble:0.36 person_running:0.24 crowd:0.19 music:0.11 rail_transport:0.10 train:0.10 gunshot_gunfire:0.09
+69.0 music:0.50 wind_instrument:0.46 speech:0.44 person_running:0.38 saxophone:0.31 babble:0.20 brass_instrument:0.19 person_walking:0.19 crowd:0.17 chatter:0.17 thump_thud:0.14 trumpet:0.13 tap:0.12 clarinet:0.10 percussion:0.08
+72.0 person_running:0.56 speech:0.56 cat_meow:0.49 cat:0.44 babble:0.40 chatter:0.30 person_walking:0.26 crowd:0.22 horse_clip_clop:0.19 music:0.11
+75.0 speech:0.50 cutlery_silverware:0.28 dishes_pots_pans:0.25 glass_clink:0.20 babble:0.13 music:0.11 person_walking:0.09 chatter:0.09 boat_water_vehicle:0.09
+78.0 speech:0.48 babble:0.29 chatter:0.28 music:0.15 traffic_noise:0.09 crowd:0.09 boat_water_vehicle:0.09
+81.0 speech:0.45 chatter:0.31 babble:0.24 crowd:0.13 music:0.12
+84.0 chatter:0.55 speech:0.46 babble:0.28 person_walking:0.24 crowd:0.23 music:0.16 person_running:0.11 door:0.10 horse_clip_clop:0.08 thump_thud:0.08
+87.0 speech:0.55 chatter:0.40 music:0.33 laughter:0.29 train:0.16 rail_transport:0.16 babble:0.15 chuckle_chortle:0.13 railroad_car:0.12 crowd:0.11 train_horn:0.08 snicker:0.08
+90.0 speech:0.51 laughter:0.47 babble:0.38 rail_transport:0.22 train:0.21 baby_laughter:0.20 railroad_car:0.17 chatter:0.16 giggling:0.14 chuckle_chortle:0.14 belly_laugh:0.12 playing_volleyball:0.11 traffic_noise:0.10 basketball_bounce:0.10 snicker:0.10 music:0.09
+93.0 speech:0.43 chatter:0.34 babble:0.20 crowd:0.19 music:0.11
+96.0 speech:0.49 babble:0.36 chatter:0.33 laughter:0.32 crowd:0.23 person_running:0.14 chuckle_chortle:0.14 person_walking:0.13 giggling:0.13 baby_laughter:0.09 belly_laugh:0.09
+99.0 speech:0.43 babble:0.41 music:0.37 chatter:0.33 brass_instrument:0.15 crowd:0.15 water:0.13 person_walking:0.12 trombone:0.12 boat_water_vehicle:0.11 person_running:0.10 horse_clip_clop:0.10 wind_instrument:0.09
+102.0 speech:0.40 chatter:0.36 babble:0.25 crowd:0.21 music:0.21 horse_clip_clop:0.18 person_running:0.14 clock:0.10 horse_neigh:0.09 tick_tock:0.08
+105.0 speech:0.40 chatter:0.35 babble:0.29 crowd:0.24 rail_transport:0.17 train:0.15 railroad_car:0.11 music:0.08
+108.0 speech:0.52 babble:0.43 chatter:0.40 crowd:0.22 rail_transport:0.20 train:0.18 railroad_car:0.16 boat_water_vehicle:0.13 water:0.13 music:0.12 fireworks:0.12 wind:0.11 wind_noise_microphone:0.09 subway_metro:0.09 bowling_impact:0.08
+111.0 chatter:0.66 babble:0.54 speech:0.53 crowd:0.30 laughter:0.16 music:0.10 chuckle_chortle:0.08
+114.0 babble:0.44 speech:0.41 chatter:0.39 chopping_food:0.25 playing_tennis:0.24 crowd:0.22 laughter:0.11
+117.0 speech:0.52 laughter:0.35 babble:0.27 chatter:0.22 music:0.16 giggling:0.16 bowling_impact:0.13 chuckle_chortle:0.12 baby_laughter:0.12 person_walking:0.12 belly_laugh:0.11 crowd:0.09

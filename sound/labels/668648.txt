@@ -1,0 +1,4 @@
+0.0 humming:0.50 choir_singing:0.48 cow_moo:0.42 singing:0.36 yodeling:0.10 battle_cry:0.08
+3.0 singing:0.39 music:0.22 sigh:0.19 humming:0.17 choir_singing:0.16 plucked_string_instrument:0.10
+6.0 music:0.39 humming:0.38 singing:0.38 speech:0.17 mosquito_buzz:0.10 percussion:0.10 brass_instrument:0.10 wind_instrument:0.10
+9.0 music:0.56 screaming:0.41 speech:0.38 shout:0.35 yell:0.23 keyboard_musical:0.15 battle_cry:0.12 brass_instrument:0.11 piano:0.09 synthesizer:0.09 alarm_clock:0.08

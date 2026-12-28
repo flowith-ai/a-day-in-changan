@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>长安的一天</title>
+    <meta name="description" content="一镜到底的唐长安。影片随时能停，停下就走进去。" />
+    <meta property="og:title" content="长安的一天 · A Day in Tang Chang’an" />
+    <meta property="og:description" content="Stop the film anywhere and walk in." />
+    <meta property="og:image" content="og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d0b09" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="s.css" />
+    <link rel="modulepreload" href="walk.js" />
+  </head>
+  <body class="intro">
+    <video id="v" playsinline preload="metadata" poster="poster.jpg"></video><canvas id="c"></canvas>
+    <div id="shade"></div>
+    <svg id="ring" viewBox="-50 -50 100 100">
+      <circle r="40" />
+      <circle r="6" />
+    </svg>
+    <header id="col">
+      <a href="https://flowith.io" target="_blank" rel="noopener">flowith.io</a><span id="links"></span>
+    </header>
+    <section id="intro">
+      <h1 id="ttl"></h1>
+      <p data-t="sub"></p>
+      <div class="go"><button id="play" data-t="play"></button><button id="into" data-t="into"></button></div>
+      <small data-t="tip0"></small>
+    </section>
+    <section id="cap">
+      <h2></h2>
+      <p></p>
+    </section>
+    <p id="hint"></p>
+    <form id="sign" autocomplete="off">
+      <input id="nm" maxlength="24" enterkeyhint="done" spellcheck="false" /><button
+        type="button"
+        id="pic"
+        data-t="pic"
+      ></button
+      ><button type="button" id="lnk" data-t="lnk"></button>
+    </form>
+    <nav id="bar">
+      <button id="pp" aria-label="play"></button>
+      <div id="tl"><i id="buf"></i><i id="pos"></i><b id="tip"></b></div>
+      <button id="snd" aria-label="sound"></button>
+    </nav>
+    <svg id="map"></svg>
+    <a id="far" href="#"></a>
+    <section id="end">
+      <p data-t="line"></p>
+      <div><span id="links2"></span><button id="again" data-t="again"></button></div>
+    </section>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

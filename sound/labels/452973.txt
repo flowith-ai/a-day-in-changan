@@ -1,0 +1,57 @@
+0.0 speech:0.63 bird:0.45 bird_vocalization:0.34 fowl:0.33 bird_chirp_tweet:0.29 wind:0.16 water:0.15 duck_quack:0.13 wind_noise_microphone:0.09 music:0.08 goose_honk:0.08
+3.0 speech:0.59 bird:0.36 bird_vocalization:0.21 bird_chirp_tweet:0.21 chatter:0.20 music:0.13 wind:0.12 pigeon_dove_coo:0.10 rail_transport:0.10 babble:0.09 plucked_string_instrument:0.08 traffic_noise:0.08
+6.0 bird:0.63 bird_vocalization:0.59 speech:0.54 bird_chirp_tweet:0.54 chatter:0.43 singing:0.17 music:0.12 babble:0.12 bird_squawk:0.11
+9.0 speech:0.63 bird:0.62 bird_vocalization:0.57 bird_chirp_tweet:0.52 pigeon_dove_coo:0.28 traffic_noise:0.24 chatter:0.19 door:0.16 babble:0.14 wind:0.12 bird_flapping:0.09 tap:0.09 bird_squawk:0.08
+12.0 speech:0.58 bird:0.53 bird_vocalization:0.50 bird_chirp_tweet:0.46 chatter:0.30 babble:0.19 fowl:0.17 crowd:0.13 music:0.11 bird_squawk:0.09 pigeon_dove_coo:0.08
+15.0 speech:0.64 bird:0.44 bird_vocalization:0.33 bird_chirp_tweet:0.29 wind:0.14 babble:0.12 person_walking:0.11 gunshot_gunfire:0.11 fowl:0.09 wind_noise_microphone:0.08 pigeon_dove_coo:0.08
+18.0 speech:0.45 bird:0.40 fowl:0.35 bird_vocalization:0.28 bird_chirp_tweet:0.25 laughter:0.24 goose_honk:0.14 chuckle_chortle:0.11 thump_thud:0.09 chicken:0.09 chatter:0.08
+21.0 speech:0.60 bird:0.50 bird_vocalization:0.41 bird_chirp_tweet:0.37 pigeon_dove_coo:0.12 person_walking:0.10 music:0.10
+24.0 speech:0.65 bird:0.38 bird_vocalization:0.30 bird_chirp_tweet:0.26 pigeon_dove_coo:0.17 chatter:0.15 bird_flapping:0.14 laughter:0.13 chuckle_chortle:0.09 babble:0.09 wind:0.08 traffic_noise:0.08
+27.0 speech:0.67 bird:0.49 bird_vocalization:0.43 bird_chirp_tweet:0.38 chatter:0.20 music:0.11 person_walking:0.10 fowl:0.09 pigeon_dove_coo:0.09 thump_thud:0.08 gunshot_gunfire:0.08
+30.0 speech:0.68 bird:0.54 bird_vocalization:0.39 bird_chirp_tweet:0.36 water:0.30 wind:0.22 pigeon_dove_coo:0.17 chatter:0.12 music:0.11 wind_noise_microphone:0.10 traffic_noise:0.10 babble:0.10 person_walking:0.09 ocean:0.09 boat_water_vehicle:0.09 bird_flapping:0.09 sea_waves:0.09 stream_burbling:0.08
+33.0 speech:0.71 bird:0.50 bird_vocalization:0.38 bird_chirp_tweet:0.34 water:0.21 boat_water_vehicle:0.18 wind:0.16 playing_volleyball:0.12 singing:0.11 pigeon_dove_coo:0.10 music:0.10 rowboat_canoe_kayak:0.10 wind_noise_microphone:0.09 chatter:0.08 sailing:0.08
+36.0 speech:0.67 water:0.25 bird:0.25 chatter:0.18 babble:0.16 bird_vocalization:0.14 music:0.11 liquid_splashing:0.10 bird_chirp_tweet:0.09 liquid_sloshing:0.09 laughter:0.08
+39.0 speech:0.66 bird:0.43 chatter:0.35 bird_vocalization:0.34 babble:0.34 bird_chirp_tweet:0.28 crowd:0.17 wind:0.13 pigeon_dove_coo:0.13 music:0.09 traffic_noise:0.08
+42.0 speech:0.72 chatter:0.34 bird:0.32 babble:0.30 bird_vocalization:0.22 person_walking:0.19 crowd:0.18 wind:0.14 bird_chirp_tweet:0.14 music:0.12 playing_volleyball:0.10 person_running:0.08
+45.0 speech:0.66 chatter:0.42 bird:0.42 water:0.31 bird_vocalization:0.26 babble:0.23 bird_chirp_tweet:0.23 wind:0.19 pigeon_dove_coo:0.18 sea_waves:0.16 ocean:0.15 crowd:0.13 stream_burbling:0.11 music:0.11 wind_noise_microphone:0.10 waterfall:0.08 laughter:0.08
+48.0 speech:0.66 chatter:0.58 babble:0.54 crowd:0.35 bird:0.27 bird_vocalization:0.19 music:0.14 bird_chirp_tweet:0.13 person_walking:0.11 wind:0.10 traffic_noise:0.10
+51.0 speech:0.69 chatter:0.36 babble:0.34 playing_volleyball:0.28 crowd:0.21 laughter:0.14 music:0.12 bird:0.11
+54.0 speech:0.53 bird:0.44 bird_vocalization:0.32 bird_chirp_tweet:0.31 wind:0.27 water:0.27 ocean:0.16 pigeon_dove_coo:0.15 wind_noise_microphone:0.14 sea_waves:0.13 bird_flapping:0.11 wind_rustling_leaves:0.11 stream_burbling:0.10 fowl:0.08
+57.0 speech:0.69 bird:0.21 bird_vocalization:0.13 fowl:0.13 bird_chirp_tweet:0.10 bowling_impact:0.10 music:0.09 chicken:0.09
+60.0 speech:0.69 bird:0.47 bird_vocalization:0.35 bird_chirp_tweet:0.29 wind:0.22 insect:0.19 person_walking:0.15 bee_buzz:0.13 chatter:0.13 door:0.12 pigeon_dove_coo:0.12 wind_rustling_leaves:0.10 fly_buzz:0.09 wind_noise_microphone:0.09
+63.0 speech:0.64 water:0.24 bird:0.23 chatter:0.22 babble:0.21 wind:0.16 bird_vocalization:0.15 music:0.15 traffic_noise:0.14 bird_chirp_tweet:0.12 pigeon_dove_coo:0.10 stream_burbling:0.09 crowd:0.08
+66.0 speech:0.67 bird:0.37 chatter:0.35 bird_vocalization:0.30 babble:0.27 bird_chirp_tweet:0.26 crowd:0.23 fowl:0.11 music:0.09 wind:0.09 traffic_noise:0.09
+69.0 speech:0.30 bird:0.24 bell:0.17 bird_chirp_tweet:0.17 wind:0.16 bird_vocalization:0.15 cow_moo:0.11 music:0.10
+72.0 speech:0.63 water:0.26 ocean:0.21 waterfall:0.21 wind:0.21 sea_waves:0.19 wind_noise_microphone:0.14 music:0.12 rail_transport:0.12 traffic_noise:0.11 train:0.10 railroad_car:0.09
+75.0 speech:0.29 wind:0.27 bird:0.22 music:0.16 water:0.15 rail_transport:0.14 bird_vocalization:0.14 wind_noise_microphone:0.13 train:0.12 wind_rustling_leaves:0.11 insect:0.11 bird_chirp_tweet:0.10 railroad_car:0.10
+78.0 speech:0.64 water:0.43 traffic_noise:0.27 waterfall:0.20 wind:0.19 ocean:0.17 sea_waves:0.17 boat_water_vehicle:0.15 wind_noise_microphone:0.14 bus:0.13 air_conditioner:0.12 gurgling:0.11 stream_burbling:0.11 music:0.11 engine:0.11 liquid_spraying:0.10 rail_transport:0.09 train:0.08 babble:0.08 motorboat_speedboat:0.08
+81.0 speech:0.70 water:0.36 traffic_noise:0.27 wind:0.27 sea_waves:0.25 waterfall:0.24 ocean:0.23 wind_noise_microphone:0.19 bus:0.15 babble:0.14 air_conditioner:0.13 music:0.12 liquid_spraying:0.11 chatter:0.09 stream_burbling:0.08 boat_water_vehicle:0.08 mechanical_fan:0.08 rail_transport:0.08
+84.0 speech:0.67 water:0.38 ocean:0.25 wind:0.24 sea_waves:0.20 waterfall:0.16 wind_noise_microphone:0.16 door:0.12 mechanical_fan:0.12 air_conditioner:0.11 music:0.11 stream_burbling:0.10 wind_rustling_leaves:0.09
+87.0 speech:0.57 bird:0.22 water:0.22 rail_transport:0.17 wind:0.16 train:0.15 bird_vocalization:0.14 railroad_car:0.14 traffic_noise:0.13 ocean:0.13 bird_chirp_tweet:0.12 sea_waves:0.11 subway_metro:0.10 wind_noise_microphone:0.09 music:0.08
+90.0 speech:0.72 basketball_bounce:0.22 train:0.19 rail_transport:0.18 music:0.16 crowd:0.14 playing_volleyball:0.14 railroad_car:0.12 playing_badminton:0.11 traffic_noise:0.09 emergency_vehicle:0.09 door:0.08 babble:0.08
+93.0 speech:0.67 playing_badminton:0.31 playing_tennis:0.18 bowling_impact:0.15 playing_volleyball:0.13 music:0.12 babble:0.11 slap_smack:0.11 traffic_noise:0.10 wind:0.10 water:0.08
+96.0 speech:0.56 water:0.40 wind:0.26 ocean:0.21 waterfall:0.19 sea_waves:0.19 wind_noise_microphone:0.16 air_conditioner:0.14 music:0.11 rail_transport:0.11 stream_burbling:0.10 printer:0.10 train:0.09 wind_rustling_leaves:0.09 person_walking:0.09 babble:0.09 door:0.09 subway_metro:0.08
+99.0 water:0.41 ocean:0.35 sea_waves:0.27 wind:0.24 speech:0.16 wind_noise_microphone:0.15 bird:0.10 subway_metro:0.09 snoring:0.09 music:0.09
+102.0 speech:0.50 wind:0.19 wind_noise_microphone:0.17 ocean:0.16 sea_waves:0.13 rail_transport:0.11 water:0.10 door:0.10 train:0.09 railroad_car:0.09 music:0.08
+105.0 speech:0.65 water:0.46 stream_burbling:0.30 sheep_bleat:0.24 cow_moo:0.20 wind:0.19 ocean:0.19 bird:0.18 boat_water_vehicle:0.18 rowboat_canoe_kayak:0.18 train:0.17 gurgling:0.16 rail_transport:0.16 railroad_car:0.16 liquid_splashing:0.15 sea_waves:0.13 wind_noise_microphone:0.12 cowbell:0.11 bird_vocalization:0.11 bird_chirp_tweet:0.10 liquid_trickle_dribble:0.10 sailing:0.08 liquid_sloshing:0.08
+108.0 speech:0.62 traffic_noise:0.28 glass_clink:0.18 bird:0.15 wind:0.15 bus:0.13 bird_vocalization:0.12 rail_transport:0.12 train:0.10 bird_chirp_tweet:0.10 door:0.09 music:0.09 water:0.09 railroad_car:0.08 truck:0.08 wind_noise_microphone:0.08 laughter:0.08 slap_smack:0.08
+111.0 speech:0.68 basketball_bounce:0.43 wind:0.22 bird:0.18 bird_vocalization:0.16 bird_chirp_tweet:0.15 wind_noise_microphone:0.13 water:0.12 babble:0.11 person_walking:0.10 crowd:0.09 chatter:0.09 ocean:0.08
+114.0 speech:0.67 bird:0.35 bird_vocalization:0.29 bird_chirp_tweet:0.24 wind:0.15 sneeze:0.14 pigeon_dove_coo:0.11 laughter:0.10 rail_transport:0.09
+117.0 speech:0.84 insect:0.50 bird:0.43 fly_buzz:0.36 bee_buzz:0.34 bird_vocalization:0.34 bird_chirp_tweet:0.31 mosquito_buzz:0.20 pigeon_dove_coo:0.13
+120.0 speech:0.78 bird:0.37 wind:0.36 bird_vocalization:0.35 water:0.30 bird_chirp_tweet:0.23 wind_noise_microphone:0.16 ocean:0.15 wind_rustling_leaves:0.14 person_walking:0.12 sea_waves:0.12 basketball_bounce:0.11 playing_tennis:0.09 music:0.09 playing_badminton:0.08
+123.0 speech:0.79 bird:0.40 bird_vocalization:0.31 bird_chirp_tweet:0.30 yell:0.21 shout:0.20 wind:0.18 laughter:0.18 chatter:0.17 babble:0.17 crowd:0.17 water:0.14 pigeon_dove_coo:0.12 music:0.11 chuckle_chortle:0.10 screaming:0.09
+126.0 speech:0.85 cow_moo:0.80 bird:0.25 bird_vocalization:0.18 chatter:0.17 bird_chirp_tweet:0.16 babble:0.11 bell:0.11 crowd:0.10 person_walking:0.10
+129.0 bird:0.44 speech:0.44 bird_vocalization:0.29 fowl:0.23 bird_chirp_tweet:0.23 music:0.13 cow_moo:0.13 insect:0.10 goose_honk:0.09
+132.0 speech:0.53 bird:0.43 bird_vocalization:0.35 bird_chirp_tweet:0.29 chatter:0.25 babble:0.17 pigeon_dove_coo:0.12 person_walking:0.10 wind:0.10 crowd:0.08
+135.0 speech:0.57 door:0.31 door_slam:0.22 door_sliding:0.17 bowling_impact:0.14 cough:0.14 laughter:0.12 playing_squash:0.11 chatter:0.11 chuckle_chortle:0.08
+138.0 speech:0.74 bird:0.52 bird_vocalization:0.41 bird_chirp_tweet:0.29 music:0.22 chatter:0.19 crow_caw:0.13 wind:0.13 bird_squawk:0.13 traffic_noise:0.13 babble:0.11 water:0.10 plucked_string_instrument:0.09 singing:0.08
+141.0 speech:0.60 bird:0.36 bird_vocalization:0.28 bird_chirp_tweet:0.26 water:0.19 chatter:0.17 babble:0.17 music:0.12 wind:0.11 crowd:0.10
+144.0 speech:0.72 chatter:0.36 door:0.16 babble:0.16 music:0.15 bowling_impact:0.14 crowd:0.12 door_slam:0.09 laughter:0.09 door_sliding:0.08
+147.0 speech:0.66 chatter:0.22 babble:0.16 laughter:0.10 dog:0.09 person_walking:0.09
+150.0 speech:0.67 chatter:0.24 laughter:0.22 music:0.21 babble:0.21 bird:0.20 chuckle_chortle:0.15 wind:0.13 bird_vocalization:0.12 fowl:0.11 water:0.11 plucked_string_instrument:0.11 crowd:0.09 crow_caw:0.09 bird_chirp_tweet:0.08 ocean:0.08 glass_clink:0.08 wind_noise_microphone:0.08 sea_waves:0.08
+153.0 speech:0.81 bird:0.42 bird_vocalization:0.39 babble:0.35 chatter:0.34 bird_chirp_tweet:0.33 crowd:0.15 playing_volleyball:0.14 wind:0.14 laughter:0.13 traffic_noise:0.11 chuckle_chortle:0.10
+156.0 speech:0.79 babble:0.50 chatter:0.34 person_walking:0.26 crowd:0.24 wind:0.22 person_running:0.21 wind_noise_microphone:0.12 bird:0.10 water:0.09 music:0.09
+159.0 speech:0.81 babble:0.65 chatter:0.62 crowd:0.29 music:0.13 laughter:0.10
+162.0 speech:0.68 chatter:0.41 bird:0.39 bird_vocalization:0.27 bird_chirp_tweet:0.23 babble:0.23 crowd:0.22 pigeon_dove_coo:0.18 music:0.14 laughter:0.12 wind:0.10 chuckle_chortle:0.09 water:0.09
+165.0 speech:0.70 chatter:0.29 babble:0.24 bird:0.17 crowd:0.11 music:0.10 bird_vocalization:0.10 cow_moo:0.10 wind:0.09
+168.0 speech:0.69 bird:0.28 bird_vocalization:0.21 bird_chirp_tweet:0.20 playing_badminton:0.14 chatter:0.13 babble:0.11 playing_volleyball:0.10 basketball_bounce:0.10 sheep_bleat:0.09 laughter:0.09 pigeon_dove_coo:0.09 music:0.09

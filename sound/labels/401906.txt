@@ -1,0 +1,21 @@
+0.0 speech:0.64 chatter:0.63 crowd:0.40 shout:0.32 babble:0.30 children_shouting:0.30 music:0.09
+3.0 chatter:0.88 speech:0.55 crowd:0.42 babble:0.33 fowl:0.15 music:0.14 laughter:0.11 person_walking:0.08
+6.0 chatter:0.87 speech:0.54 crowd:0.50 babble:0.27 music:0.13
+9.0 chatter:0.84 crowd:0.47 speech:0.46 babble:0.36 music:0.20
+12.0 chatter:0.85 babble:0.46 crowd:0.45 speech:0.43 person_walking:0.13 person_running:0.12 laughter:0.11 music:0.09
+15.0 chatter:0.66 speech:0.51 crowd:0.45 babble:0.25 person_running:0.24 music:0.21 person_walking:0.17 tick:0.10 tick_tock:0.10
+18.0 chatter:0.83 crowd:0.57 speech:0.43 babble:0.42 person_walking:0.20 music:0.12 person_running:0.10
+21.0 chatter:0.79 speech:0.59 crowd:0.43 babble:0.36 person_walking:0.19 person_running:0.14 music:0.09
+24.0 chatter:0.88 crowd:0.57 babble:0.35 speech:0.34 music:0.30 shout:0.08
+27.0 chatter:0.92 crowd:0.51 babble:0.45 speech:0.44 person_walking:0.17 music:0.12 bird:0.10
+30.0 chatter:0.92 speech:0.59 crowd:0.51 babble:0.33 person_walking:0.31 person_running:0.14
+33.0 chatter:0.74 speech:0.60 babble:0.39 crowd:0.36 music:0.14 person_walking:0.13
+36.0 chatter:0.71 speech:0.44 crowd:0.41 babble:0.37 music:0.16 person_walking:0.12
+39.0 chatter:0.71 crowd:0.46 babble:0.46 speech:0.31 music:0.15 person_walking:0.13 person_running:0.08
+42.0 chatter:0.68 crowd:0.51 speech:0.46 babble:0.36 person_walking:0.30 music:0.17 horse_clip_clop:0.10 person_running:0.10 door:0.09
+45.0 chatter:0.60 speech:0.54 babble:0.42 crowd:0.33 person_walking:0.17 shout:0.10 music:0.10 children_shouting:0.10
+48.0 chatter:0.69 speech:0.43 sneeze:0.35 babble:0.34 crowd:0.26 music:0.10 nose_blowing:0.09
+51.0 chatter:0.57 speech:0.33 crowd:0.23 babble:0.21 music:0.15 person_walking:0.09
+54.0 chatter:0.76 babble:0.45 crowd:0.43 speech:0.35 person_walking:0.26 music:0.24 bell:0.12
+57.0 chatter:0.57 crowd:0.37 speech:0.32 babble:0.23 music:0.19 person_walking:0.15 laughter:0.08
+60.0 chatter:0.75 crowd:0.45 babble:0.44 speech:0.39 person_walking:0.14 music:0.13

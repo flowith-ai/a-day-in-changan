@@ -1,0 +1,20 @@
+0.0 chatter:0.70 music:0.46 speech:0.42 babble:0.26 crowd:0.26 keyboard_musical:0.19 wind_instrument:0.09 organ:0.08
+3.0 chatter:0.64 speech:0.48 crowd:0.32 babble:0.23 music:0.21 laughter:0.16 chuckle_chortle:0.14
+6.0 chatter:0.61 speech:0.52 sheep_bleat:0.38 crowd:0.34 babble:0.25 laughter:0.14 chuckle_chortle:0.13 music:0.11
+9.0 speech:0.55 chatter:0.33 sheep_bleat:0.27 music:0.15 singing:0.14 harmonica:0.09
+12.0 chatter:0.74 speech:0.45 crowd:0.39 music:0.31 babble:0.28 plucked_string_instrument:0.23 singing:0.15 guitar:0.10 shout:0.08
+15.0 chatter:0.70 speech:0.50 crowd:0.38 shout:0.16 music:0.15 babble:0.12 singing:0.12 laughter:0.10 screaming:0.10 crying_sobbing:0.09 baby_crying:0.08
+18.0 chatter:0.78 crowd:0.35 speech:0.34 babble:0.15 music:0.10 shout:0.09 yell:0.08
+21.0 chatter:0.79 speech:0.50 crowd:0.38 laughter:0.18 babble:0.15 music:0.15 chuckle_chortle:0.12 shout:0.11 plucked_string_instrument:0.09 screaming:0.08
+24.0 speech:0.57 chatter:0.52 crowd:0.44 babble:0.20 shout:0.15 music:0.12 battle_cry:0.09 yell:0.09
+27.0 chatter:0.70 speech:0.56 crowd:0.31 babble:0.21 music:0.16 plucked_string_instrument:0.11
+30.0 chatter:0.70 speech:0.47 crowd:0.32 babble:0.23 music:0.14
+33.0 chatter:0.72 speech:0.63 crowd:0.46 babble:0.29 yell:0.19 laughter:0.17 shout:0.16 chuckle_chortle:0.12 screaming:0.09 music:0.09
+36.0 chatter:0.59 speech:0.47 crowd:0.32 babble:0.18 crying_sobbing:0.18 baby_crying:0.17 shout:0.11 music:0.11 cow_moo:0.10 screaming:0.09
+39.0 chatter:0.60 speech:0.52 crowd:0.25 music:0.22 babble:0.10 singing:0.10
+42.0 speech:0.53 chatter:0.47 music:0.22 crowd:0.21 laughter:0.14 door:0.14 singing:0.13 babble:0.13 playing_volleyball:0.10 door_slam:0.09 wind_instrument:0.09 chuckle_chortle:0.09 plucked_string_instrument:0.08
+45.0 chatter:0.58 speech:0.54 crowd:0.35 babble:0.18 music:0.14 shout:0.13 screaming:0.10 laughter:0.09 yell:0.09
+48.0 chatter:0.69 speech:0.60 crowd:0.35 babble:0.18 music:0.16 singing:0.15 laughter:0.12 chuckle_chortle:0.10
+51.0 chatter:0.65 speech:0.39 crowd:0.38 music:0.24 babble:0.16 laughter:0.12 plucked_string_instrument:0.12 shout:0.11 chuckle_chortle:0.09
+54.0 chatter:0.73 speech:0.59 crowd:0.21 babble:0.11 music:0.11
+57.0 chatter:0.88 speech:0.48 crowd:0.37 music:0.16 laughter:0.15 babble:0.12 chuckle_chortle:0.11

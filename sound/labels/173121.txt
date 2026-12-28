@@ -1,0 +1,30 @@
+0.0 person_running:0.63 speech:0.59 horse_clip_clop:0.56 person_walking:0.33 music:0.17 horse_neigh:0.11
+3.0 speech:0.86 door:0.66 person_walking:0.64 door_slam:0.45 fowl:0.25 person_running:0.23 horse_clip_clop:0.22 music:0.19 bird:0.18 thump_thud:0.12 door_sliding:0.12 chicken:0.11 bird_vocalization:0.11 chicken_cluck:0.09 bell:0.09
+6.0 speech:0.74 person_running:0.38 person_walking:0.35 door:0.20 horse_clip_clop:0.18 thump_thud:0.17 music:0.16 door_slam:0.12 tap:0.10
+9.0 person_walking:0.58 person_running:0.54 speech:0.31 horse_clip_clop:0.20 door:0.20 thump_thud:0.16 door_slam:0.12 music:0.10 basketball_bounce:0.10
+12.0 door_slam:0.80 door:0.75 speech:0.50 thump_thud:0.31 door_sliding:0.17 person_walking:0.16 gunshot_gunfire:0.11 tap:0.10 skateboard:0.10 music:0.10 artillery_fire:0.08
+15.0 speech:0.54 horse_clip_clop:0.32 person_running:0.32 bell:0.27 person_walking:0.20 music:0.11 cowbell:0.09
+18.0 speech:0.79 person_walking:0.35 door:0.25 skateboard:0.22 horse_clip_clop:0.18 door_slam:0.18 wind:0.10 bird:0.09 insect:0.09 person_running:0.09 bicycle:0.09
+21.0 speech:0.76 horse_clip_clop:0.50 person_running:0.43 person_walking:0.25 horse_neigh:0.13 music:0.13 playing_volleyball:0.13 skiing:0.10
+24.0 horse_clip_clop:0.68 speech:0.54 bird:0.24 person_walking:0.23 bird_vocalization:0.20 horse_neigh:0.20 bird_chirp_tweet:0.17 door:0.15 person_running:0.10 fowl:0.09
+27.0 speech:0.68 horse_clip_clop:0.30 bell:0.27 cowbell:0.26 person_running:0.25 bird:0.18 bird_vocalization:0.15 cow_moo:0.14 fowl:0.12 person_walking:0.10 bird_chirp_tweet:0.09 sheep_bleat:0.08
+30.0 speech:0.76 person_walking:0.19 door:0.19 horse_clip_clop:0.17 babble:0.14 laughter:0.11 door_slam:0.10 chatter:0.10 power_windows:0.08
+33.0 speech:0.72 door:0.51 door_slam:0.42 gunshot_gunfire:0.33 artillery_fire:0.32 person_walking:0.15 thump_thud:0.13 music:0.12 knock:0.11 horse_clip_clop:0.09 door_sliding:0.09 bird:0.08
+36.0 cat:0.85 cat_meow:0.82 speech:0.80 person_walking:0.22 music:0.19 person_running:0.16 cat_purr:0.09
+39.0 squeak:0.65 speech:0.64 door:0.21 door_sliding:0.15 dog_whimper:0.15 dog:0.12 person_walking:0.11 fowl:0.11 goose_honk:0.09 horse_clip_clop:0.09 door_slam:0.08
+42.0 speech:0.89 person_running:0.36 person_walking:0.24 horse_clip_clop:0.23 bird:0.18 skiing:0.14 music:0.11 bird_vocalization:0.10 playing_volleyball:0.09
+45.0 speech:0.69 person_running:0.61 horse_clip_clop:0.53 person_walking:0.26 chatter:0.09 babble:0.09
+48.0 speech:0.67 door:0.41 door_slam:0.38 person_walking:0.31 horse_clip_clop:0.22 music:0.14 thump_thud:0.14 door_sliding:0.11 person_running:0.08
+51.0 speech:0.79 horse_clip_clop:0.46 person_walking:0.22 horse_neigh:0.20 music:0.16 bird:0.16 bird_vocalization:0.13 door:0.12 bird_chirp_tweet:0.09 person_running:0.08
+54.0 speech:0.71 music:0.29 person_walking:0.24 door:0.21 horse_clip_clop:0.19 thump_thud:0.19 skateboard:0.11 person_running:0.11 door_slam:0.10
+57.0 horse_clip_clop:0.75 speech:0.75 person_running:0.30 horse_neigh:0.27 music:0.25 person_walking:0.21 bird:0.16 bird_vocalization:0.12 door:0.08
+60.0 person_running:0.55 person_walking:0.34 horse_clip_clop:0.22 speech:0.22 humming:0.18 shofar:0.17 music:0.16 dog:0.16 cow_moo:0.15 thump_thud:0.14 sheep_bleat:0.11 laughter:0.11 bell:0.10 wind_instrument:0.09
+63.0 speech:0.69 horse_clip_clop:0.28 person_walking:0.19 boat_water_vehicle:0.16 skateboard:0.16 horse_neigh:0.15 sheep_bleat:0.13 wind:0.13 rowboat_canoe_kayak:0.11 wind_noise_microphone:0.10 skiing:0.10 sailing:0.09
+66.0 speech:0.56 person_walking:0.27 music:0.19 person_running:0.14 horse_clip_clop:0.09 wind:0.09 firecracker:0.08 bird:0.08
+69.0 speech:0.77 keys_jangling:0.53 cowbell:0.35 bell:0.35 person_walking:0.31 fowl:0.18 cow_moo:0.14 chicken:0.12 music:0.12 horse_clip_clop:0.10 glass_clink:0.09 bicycle:0.08
+72.0 speech:0.59 person_walking:0.46 person_running:0.45 horse_clip_clop:0.32 thump_thud:0.31 music:0.14 dog:0.13 sigh:0.11 fowl:0.10 horse_neigh:0.10
+75.0 speech:0.64 door:0.46 door_slam:0.44 person_walking:0.36 thump_thud:0.20 glass_breaking:0.18 person_running:0.15 laughter:0.14 giggling:0.10 skateboard:0.09 music:0.09 bicycle:0.09 keys_jangling:0.08
+78.0 speech:0.76 door:0.41 door_slam:0.29 fowl:0.17 music:0.15 door_sliding:0.13 chicken:0.13 power_windows:0.12 chopping_wood:0.12 chicken_cluck:0.11 keys_jangling:0.11 thump_thud:0.11 person_walking:0.11 bird:0.10 knock:0.09 wood_cracking:0.09
+81.0 speech:0.68 laughter:0.53 snicker:0.28 chuckle_chortle:0.28 music:0.22 giggling:0.20 fowl:0.18 person_walking:0.17 horse_clip_clop:0.16 playing_volleyball:0.14 chicken:0.13 chicken_cluck:0.11 belly_laugh:0.11 thump_thud:0.10 bird:0.09 chatter:0.08
+84.0 speech:0.78 horse_clip_clop:0.37 person_walking:0.34 door:0.21 keys_jangling:0.18 music:0.16 person_running:0.13 insect:0.09 door_slam:0.08
+87.0 speech:0.78 door:0.22 person_walking:0.21 keys_jangling:0.19 zipper:0.15 bell:0.14 horse_clip_clop:0.10 music:0.09

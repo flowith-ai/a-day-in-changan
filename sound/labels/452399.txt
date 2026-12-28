@@ -1,0 +1,17 @@
+0.0 chatter:0.71 crowd:0.51 speech:0.46 babble:0.31 music:0.14 person_walking:0.10 laughter:0.08
+3.0 chatter:0.59 speech:0.47 crowd:0.33 music:0.31 babble:0.21 person_walking:0.13 thump_thud:0.10
+6.0 chatter:0.72 speech:0.45 babble:0.34 crowd:0.33 person_walking:0.29 music:0.20 door:0.11
+9.0 chatter:0.82 speech:0.47 crowd:0.44 babble:0.36 music:0.16 person_walking:0.14
+12.0 chatter:0.84 crowd:0.41 speech:0.30 babble:0.21 music:0.17 wind_instrument:0.09
+15.0 chatter:0.87 speech:0.51 crowd:0.46 babble:0.32 music:0.20
+18.0 chatter:0.85 crowd:0.57 babble:0.39 speech:0.38 music:0.21 person_walking:0.11
+21.0 chatter:0.81 speech:0.57 crowd:0.52 cutlery_silverware:0.43 dishes_pots_pans:0.31 music:0.22 glass_clink:0.22 babble:0.22 laughter:0.10
+24.0 chatter:0.88 crowd:0.57 speech:0.55 babble:0.50 music:0.21 person_walking:0.12
+27.0 chatter:0.89 crowd:0.54 speech:0.48 babble:0.45 laughter:0.27 chuckle_chortle:0.20 person_walking:0.14 music:0.14
+30.0 chatter:0.86 speech:0.58 crowd:0.41 laughter:0.34 chuckle_chortle:0.33 babble:0.32 music:0.14
+33.0 chatter:0.89 speech:0.47 crowd:0.38 babble:0.27 slap_smack:0.18 person_walking:0.10 door:0.09 laughter:0.09 music:0.09 chuckle_chortle:0.09
+36.0 chatter:0.80 crowd:0.47 speech:0.37 babble:0.30 dog_bow_wow:0.16 music:0.16 dog:0.15 laughter:0.13 chuckle_chortle:0.13 person_walking:0.13 dog_bark:0.08
+39.0 chatter:0.62 speech:0.51 laughter:0.27 chuckle_chortle:0.24 person_walking:0.18 crowd:0.08
+42.0 chatter:0.75 speech:0.48 crowd:0.42 laughter:0.24 chuckle_chortle:0.24 babble:0.17 person_walking:0.17 thump_thud:0.11 music:0.11 clapping:0.08
+45.0 chatter:0.85 speech:0.57 crowd:0.50 babble:0.38 music:0.32 chuckle_chortle:0.13 laughter:0.13 drum:0.10 percussion:0.09 keyboard_musical:0.09 person_walking:0.09 plucked_string_instrument:0.08
+48.0 speech:0.57 chatter:0.39 horse_clip_clop:0.35 dog:0.24 person_walking:0.15 dog_bow_wow:0.14 crowd:0.13 dishes_pots_pans:0.12 thump_thud:0.11 horse_neigh:0.11 cutlery_silverware:0.11 door:0.10 music:0.08

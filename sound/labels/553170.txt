@@ -1,0 +1,20 @@
+0.0 speech:0.66 chatter:0.60 babble:0.40 crowd:0.36 laughter:0.20 shout:0.15 music:0.13 dog:0.13 chuckle_chortle:0.11 screaming:0.10 playing_volleyball:0.08 snicker:0.08
+3.0 speech:0.76 chatter:0.69 crowd:0.31 laughter:0.23 babble:0.22 fowl:0.18 chuckle_chortle:0.16 snicker:0.12 turkey_gobble:0.12 music:0.11 person_running:0.11 playing_volleyball:0.09
+6.0 chatter:0.75 speech:0.66 crowd:0.46 babble:0.42 laughter:0.28 shout:0.20 screaming:0.17 chuckle_chortle:0.14 music:0.11 bird:0.10 snicker:0.08
+9.0 chatter:0.58 speech:0.52 door:0.41 door_slam:0.29 dishes_pots_pans:0.21 hammer:0.18 crowd:0.18 music:0.16 glass_clink:0.15 cutlery_silverware:0.14 drawer_open_close:0.13 babble:0.13 playing_volleyball:0.11
+12.0 speech:0.78 chatter:0.73 crowd:0.43 babble:0.42 laughter:0.18 music:0.13 shout:0.12 chuckle_chortle:0.10 fowl:0.10
+15.0 speech:0.75 chatter:0.57 crowd:0.38 babble:0.27 fowl:0.21 shout:0.20 person_running:0.12 laughter:0.10 goose_honk:0.09 music:0.09 duck_quack:0.09
+18.0 speech:0.70 chatter:0.58 fowl:0.45 crowd:0.34 babble:0.31 goose_honk:0.28 shout:0.15 duck_quack:0.14
+21.0 speech:0.67 chatter:0.57 crowd:0.44 laughter:0.44 chuckle_chortle:0.32 babble:0.30 shout:0.22 snicker:0.13 battle_cry:0.11 person_running:0.08
+24.0 speech:0.55 chatter:0.53 babble:0.40 crowd:0.32 music:0.17 laughter:0.14 dog:0.14 water:0.12 playing_volleyball:0.11 dog_bow_wow:0.10 liquid_splashing:0.09
+27.0 speech:0.83 shout:0.66 battle_cry:0.63 chatter:0.34 playing_volleyball:0.31 crowd:0.29 yell:0.19 screaming:0.15 booing:0.14 babble:0.11 music:0.11 person_running:0.10
+30.0 speech:0.83 laughter:0.51 fowl:0.41 duck_quack:0.33 giggling:0.28 chatter:0.28 chuckle_chortle:0.24 babble:0.20 crowd:0.16 snicker:0.15 belly_laugh:0.13 shout:0.11 screaming:0.10 goose_honk:0.09 music:0.08
+33.0 speech:0.64 chatter:0.57 babble:0.41 fowl:0.40 crowd:0.33 duck_quack:0.25 music:0.20 shout:0.09
+36.0 speech:0.62 chatter:0.47 babble:0.37 crowd:0.33 booing:0.13 shout:0.12 music:0.12 laughter:0.12 battle_cry:0.08
+39.0 speech:0.68 chatter:0.64 babble:0.31 crowd:0.30 laughter:0.25 chuckle_chortle:0.18 music:0.14 shout:0.08
+42.0 speech:0.68 chatter:0.44 babble:0.35 crowd:0.33 lion_roar:0.16 music:0.09 shout:0.08
+45.0 chatter:0.59 speech:0.56 babble:0.55 crowd:0.36 music:0.17
+48.0 babble:0.51 speech:0.51 chatter:0.48 crowd:0.32 music:0.25 person_running:0.12 person_walking:0.08
+51.0 music:0.63 speech:0.57 chatter:0.54 plucked_string_instrument:0.46 guitar:0.43 babble:0.36 crowd:0.25 guitar_strum:0.25 electric_guitar:0.23 guitar_tapping:0.21 bass_guitar:0.19 bowed_string_instrument:0.16 steel_guitar_slide_guitar:0.15 keyboard_musical:0.14 pig_oink:0.14 acoustic_guitar:0.14 playing_volleyball:0.11 orchestra:0.10 percussion:0.09 organ:0.09 violin_fiddle:0.09 lion_roar:0.09
+54.0 speech:0.62 babble:0.34 chatter:0.32 crowd:0.19 laughter:0.15 music:0.14 boat_water_vehicle:0.11 fowl:0.10 traffic_noise:0.10 bus:0.10 wind:0.09 playing_volleyball:0.08
+57.0 speech:0.78 playing_volleyball:0.32 babble:0.23 crowd:0.18 music:0.18 chatter:0.17 booing:0.15 shout:0.14 battle_cry:0.14 laughter:0.12 car_passing_by:0.11
